@@ -1,0 +1,38 @@
+{
+  "mode": "UI verification with intercepted sample API responses; no live database or payment checks",
+  "findings": [
+    {
+      "check": "Selected flight, next step and visible form focus",
+      "result": "passed",
+      "focus": {
+        "shadow": "rgba(16, 137, 146, 0.125) 0px 0px 0px 4px, rgba(22, 74, 100, 0.08) 0px 8px 18px 0px",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    },
+    {
+      "check": "Admin chart keyboard tooltip",
+      "result": "passed"
+    },
+    {
+      "check": "Mobile drawer, Escape, inert content and no horizontal overflow",
+      "result": "passed"
+    },
+    {
+      "check": "Reduced motion content remains visible",
+      "result": "passed"
+    },
+    {
+      "check": "Drawer closes on desktop resize",
+      "result": "passed"
+    },
+    {
+      "check": "Home service navigation and smooth route transition",
+      "result": "passed"
+    },
+    {
+      "check": "JavaScript runtime errors",
+      "result": "none"
+    }
+  ],
+  "errors": []
+}

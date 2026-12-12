@@ -1,0 +1,104 @@
+# Local development stack. Run: docker compose up -d --build --pull always
+x-backend-environment: &backend-environment
+  SPRING_PROFILES_ACTIVE: docker
+  DB_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-aerova}
+  DB_USERNAME: ${POSTGRES_USER:-aerova}
+  DB_PASSWORD: ${POSTGRES_PASSWORD:-aerova123}
+  DB_DRIVER_CLASS_NAME: org.postgresql.Driver
+  FRONTEND_URL: http://localhost:${FRONTEND_PORT:-5173}
+  MAIL_MODE: console
+  DEMO_PAYMENTS: "true"
+  OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+  OPENROUTER_MODEL: ${OPENROUTER_MODEL:-google/gemini-3.1-flash-lite}
+  AI_DAILY_LIMIT: ${AI_DAILY_LIMIT:-30}
+  DOCUMENT_KEY_FILE: /app/data/document.key
+  TZ: Asia/Ho_Chi_Minh
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-aerova}
+      POSTGRES_USER: ${POSTGRES_USER:-aerova}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-aerova123}
+      TZ: Asia/Ho_Chi_Minh
+      PGTZ: Asia/Ho_Chi_Minh
+    command: ["postgres", "-c", "timezone=Asia/Ho_Chi_Minh"]
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/src/main/resources/schema-postgres.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./backend/src/main/resources/data-postgres.sql:/docker-entrypoint-initdb.d/02-static-data.sql:ro
+      - ./backend/src/main/resources/views-postgres.sql:/docker-entrypoint-initdb.d/03-views.sql:ro
+      - ./database:/checks:ro
+    healthcheck:
+      # TCP waits for the final server, after the temporary init server stops.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+
+  db-seed:
+    build: ./backend
+    environment:
+      <<: *backend-environment
+      SPRING_PROFILES_ACTIVE: docker,demo
+      APP_SEED_ONLY: "true"
+      LARGE_DEMO_DATA: ${LARGE_DEMO_DATA:-false}
+      APP_BOOKING_EXPIRY_ENABLED: "false"
+      FLIGHT_WATCH_ENABLED: "false"
+      SERVER_PORT: "0"
+    volumes:
+      - backend_data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  backend:
+    build: ./backend
+    environment:
+      <<: *backend-environment
+    volumes:
+      - backend_data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+      db-seed:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8080}:8080"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/api/holidays"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-5173}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  adminer:
+    image: adminer:4
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${ADMINER_PORT:-8081}:8080"
+    environment:
+      ADMINER_DEFAULT_SERVER: postgres
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  backend_data:

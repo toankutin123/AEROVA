@@ -1,0 +1,352 @@
+.weather-controls {
+  position: absolute;
+  top: 106px;
+  left: 5.4vw;
+  z-index: 22;
+}
+.weather-controls .weather-switch {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  overflow: visible;
+  gap: 4px;
+}
+.weather-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #a4bacb;
+}
+.weather-live-dot.connected {
+  background: #76dfb5;
+  box-shadow: 0 0 0 3px #76dfb51a;
+}
+.weather-settings summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 11px 14px;
+  font-size: 11px;
+  color: #294b64;
+  font-weight: 650;
+}
+.weather-settings summary::-webkit-details-marker {
+  display: none;
+}
+.weather-settings summary > span {
+  margin-left: 6px;
+}
+.weather-settings-panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  width: 325px;
+  max-width: calc(100vw - 36px);
+  border: 1px solid #ffffffef;
+  border-radius: 21px;
+  padding: 22px;
+  background: #f5fafdf5;
+  box-shadow: 0 20px 60px #0c253f33;
+  backdrop-filter: blur(22px);
+  color: #183c59;
+}
+.weather-panel-title {
+  margin: 0 0 20px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.weather-settings-panel label {
+  display: block;
+  font-size: 10px;
+  margin-bottom: 8px;
+  color: #637f92;
+}
+.weather-settings-panel select {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px;
+  border: 1px solid #cbdce7;
+  border-radius: 9px;
+  background: white;
+  color: #1b405c;
+  font-size: 13px;
+}
+.weather-permission-note {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #60788a;
+  margin: 12px 0;
+}
+.weather-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+.weather-controls .weather-panel-actions button,
+.weather-controls .weather-preview button {
+  color: #244b69;
+  background: #e3edf4;
+  padding: 9px 12px;
+  font-size: 10px;
+  box-shadow: none;
+  border-radius: 8px;
+}
+.weather-controls button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.weather-preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  border-top: 1px solid #d4e2ec;
+  padding-top: 16px;
+  margin-top: 17px;
+}
+.weather-preview > span {
+  font-size: 9px;
+  color: #647f91;
+  width: 100%;
+  margin-bottom: 4px;
+}
+.weather-controls .weather-preview button[aria-pressed="true"] {
+  background: #1a4263;
+  color: white;
+}
+.weather-error {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #8a4931;
+  margin: 12px 0;
+}
+.local-weather-card {
+  position: absolute;
+  z-index: 8;
+  left: 5.4vw;
+  bottom: 78px;
+  max-width: min(480px, 88vw);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border-radius: 20px;
+  padding: 16px 21px;
+  color: #173e5b;
+  background: #f1f9fedb;
+  border: 1px solid #ffffffc9;
+  box-shadow: 0 12px 38px #27435b10;
+}
+.local-weather-icon {
+  font-size: 28px;
+  line-height: 1.1;
+  color: #597f98;
+  margin-top: 2px;
+  min-width: 25px;
+  text-align: center;
+}
+.local-weather-copy {
+  min-width: 0;
+}
+.local-weather-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.local-weather-heading strong {
+  font-weight: 600;
+}
+.local-weather-heading time {
+  font-variant-numeric: tabular-nums;
+}
+.weather-temperature {
+  font-size: 12px;
+  padding-left: 7px;
+  border-left: 1px solid #bccfdc;
+}
+.local-weather-description {
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 3px 0 7px;
+  color: #355c77;
+  text-transform: lowercase;
+}
+.local-weather-meta {
+  font-size: 9px;
+  line-height: 1.65;
+  color: #59798f;
+  margin: 0;
+}
+.weather-card-links {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 5px;
+  font-size: 8px;
+  color: #668298;
+}
+.weather-card-links a,
+.weather-card-links button {
+  color: inherit;
+  text-decoration: none;
+}
+.weather-card-links button {
+  padding: 0;
+  background: none;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.weather-card-links a:hover,
+.weather-card-links button:hover {
+  text-decoration: underline;
+}
+.weather-inline-error {
+  color: #865339;
+  font-size: 10px;
+  line-height: 1.7;
+  margin: 5px 0;
+}
+.weather-inline-error button {
+  font: inherit;
+  color: #1e4d6e;
+  border: 0;
+  background: none;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.local-weather-card[data-state="stale"] {
+  border-color: #d6b892;
+}
+.weather-overlay-rain .rain-drop {
+  width: 1px;
+  opacity: 0.5;
+  height: 55px !important;
+  animation-duration: 1.8s !important;
+}
+.weather-overlay-rain .rain-drop:nth-child(3n) {
+  display: none;
+}
+.weather-overlay-snow .rain-drop {
+  width: 5px;
+  height: 5px !important;
+  border-radius: 50%;
+  background: white;
+  animation: local-snowfall 8s linear infinite !important;
+  opacity: 0.7;
+}
+.weather-overlay-snow .rain-drop:nth-child(2n) {
+  animation-duration: 11s !important;
+}
+@keyframes local-snowfall {
+  from {
+    transform: translate(0, -5vh);
+  }
+  to {
+    transform: translate(7vw, 120vh);
+  }
+}
+.app-shell[data-night="true"] .hero-copy,
+.app-shell[data-night="true"] .auth-story,
+.app-shell[data-night="true"] .topbar,
+.app-shell[data-night="true"] .scroll-cue,
+.app-shell[data-night="true"] .hero-coordinate {
+  --ui-ink: #eff7ff;
+  --ui-soft: #c0d8e9;
+}
+.app-shell[data-night="true"] .nav-cta {
+  color: #153e67;
+}
+.app-shell[data-night="true"] {
+  background: linear-gradient(#16304c, #37536c);
+}
+.weather-controls :is(button, summary, select):focus-visible,
+.local-weather-card :is(button, a):focus-visible {
+  outline: 3px solid #4a9fce;
+  outline-offset: 3px;
+}
+@media (max-width: 860px) {
+  .weather-controls {
+    top: 80px;
+    left: 20px;
+  }
+  .home-hero {
+    min-height: max(100svh, 1070px);
+  }
+  .home-hero .booking-card {
+    bottom: 218px;
+  }
+  .local-weather-card {
+    left: 20px;
+    bottom: 60px;
+    padding: 13px 17px;
+    max-width: calc(100% - 40px);
+  }
+  .local-weather-heading {
+    font-size: 14px;
+  }
+  .local-weather-description {
+    font-size: 11px;
+  }
+}
+@media (max-width: 600px) {
+  .weather-controls {
+    top: 78px;
+    left: 16px;
+  }
+  .weather-controls .weather-switch {
+    padding: 4px;
+  }
+  .weather-controls .weather-switch > button {
+    padding: 10px 13px;
+  }
+  .home-hero {
+    min-height: max(100svh, 1070px);
+  }
+  .home-hero .booking-card {
+    bottom: 218px;
+  }
+  .local-weather-card {
+    left: 16px;
+    bottom: 65px;
+    max-width: calc(100% - 32px);
+    gap: 10px;
+    padding: 12px 14px;
+  }
+  .weather-settings-panel select {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .weather-overlay-snow .rain-drop,
+  .weather-overlay-rain .rain-drop {
+    animation: none !important;
+  }
+}
+/* Let status/error text grow naturally without covering the booking form. */
+@media (max-width: 860px) {
+  .home-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 500px 16px 75px;
+  }
+  .home-hero .booking-card {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    flex-shrink: 0;
+  }
+  .local-weather-card {
+    position: relative;
+    inset: auto;
+    max-width: 100%;
+    width: fit-content;
+  }
+}

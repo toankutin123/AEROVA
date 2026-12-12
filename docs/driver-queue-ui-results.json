@@ -1,0 +1,8 @@
+{
+  "passed": [
+    "default Sedan booking is visible to Hanoi MPV driver with precise reason, disabled action and no contact leak",
+    "customer fixes vehicle type, driver receives booking; each transition moves job to corresponding status tab",
+    "history pagination, empty status and default active jobs, desktop/mobile layout"
+  ],
+  "errors": []
+}

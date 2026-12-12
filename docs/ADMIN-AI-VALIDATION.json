@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-07",
+  "scope": "Admin AI reporting only; shared frontend changes restricted to admin behavior and new CSS classes",
+  "backend": {
+    "tests": 134,
+    "failures": 0,
+    "errors": 0,
+    "java": 21,
+    "jarBuild": "passed",
+    "newPeriodTests": 8,
+    "newReportingFlowTests": 7
+  },
+  "frontend": {
+    "unitTests": 28,
+    "build": "passed",
+    "adminBrowser": {
+      "mode": "Production Vite preview; API fixtures. Backend database/role/period flows verified by MockMvc.",
+      "checks": [
+        {
+          "check": "Thu nhập dùng nguồn riêng, chưa có đánh giá vẫn hiển thị tài xế và mở đúng bảng",
+          "result": "passed"
+        },
+        {
+          "check": "Xu hướng kinh doanh, bảng so sánh, không bịa tăng trưởng khi gốc 0, hover/phím biểu đồ",
+          "result": "passed"
+        },
+        {
+          "check": "Câu tháng 9 đi cập nhật bộ chọn ngày, tiếp nối tuyến bay và hiển thị snapshot mới",
+          "result": "passed"
+        },
+        {
+          "check": "Reload khôi phục kỳ từ hội thoại, không trở lại kỳ tháng hiện tại",
+          "result": "passed"
+        },
+        {
+          "check": "FAQ chỉ điền câu hỏi, tháng nhanh chỉ đổi bộ chọn; không tự tiêu lượt AI",
+          "result": "passed"
+        },
+        {
+          "check": "Báo cáo xu hướng 320 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Báo cáo xu hướng 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Thiếu API key vẫn xem báo cáo đúng trọng tâm từ database",
+          "result": "passed"
+        }
+      ]
+    },
+    "regressionBrowser": {
+      "mode": "Production Vite preview, API fixtures (backend workflows verified separately with MockMvc)",
+      "checks": [
+        {
+          "check": "Lịch sử opt-in riêng, xem ngữ cảnh, nguồn trên trả lời, lưu qua reload và tắt",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách desktop không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Lập kế hoạch dài, đề xuất chưa tự lưu, xác nhận/sửa/tắt bộ nhớ, reload hội thoại và xóa lịch sử",
+          "result": "passed"
+        },
+        {
+          "check": "Bảng khách hàng trong kỳ hiển thị tổng thu, hoàn tiền, thực chi và lượt thanh toán",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin desktop không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Trợ lý admin, bộ chọn kỳ, nguồn thống kê, đầy đủ tuyến xuất phát/đến, không tự gửi thông báo",
+          "result": "passed"
+        },
+        {
+          "check": "Card tài xế phân tích và admin chủ động gửi góp ý",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách 320 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin 320 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách 768 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin 768 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Chưa cấu hình key: trạng thái rõ ràng và không gửi request lỗi",
+          "result": "passed"
+        },
+        {
+          "check": "Bong bóng AI 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Bong bóng di động dùng chung luồng kế hoạch quốc tế",
+          "result": "passed"
+        }
+      ]
+    }
+  },
+  "protectedSources": [
+    "AiAssistantService",
+    "AiMemoryService",
+    "OpenRouterClient",
+    "AnalyticsService",
+    "TransferService",
+    "DriverInsightsService",
+    "docker-compose.yml"
+  ],
+  "limits": [
+    "Provider mocked/local HTTP; no real OpenRouter call using user key",
+    "Database flows verified with H2 + MockMvc; Docker Desktop/PostgreSQL volume not run here",
+    "Income is completed-trip receipts less refunds, not actual payout/salary/profit",
+    "No traffic/conversion/cost or verified long-term forecasting telemetry"
+  ]
+}

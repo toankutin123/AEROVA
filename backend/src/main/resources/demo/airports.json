@@ -1,0 +1,42 @@
+[
+  {
+    "code": "HAN",
+    "city": "Hanoi",
+    "airport": "Noi Bai International Airport"
+  },
+  {
+    "code": "SGN",
+    "city": "Ho Chi Minh City",
+    "airport": "Tan Son Nhat International Airport"
+  },
+  {
+    "code": "PQC",
+    "city": "Phu Quoc",
+    "airport": "Phu Quoc International Airport"
+  },
+  {
+    "code": "DAD",
+    "city": "Da Nang",
+    "airport": "Da Nang International Airport"
+  },
+  {
+    "code": "BKK",
+    "city": "Bangkok",
+    "airport": "Suvarnabhumi Airport"
+  },
+  {
+    "code": "SIN",
+    "city": "Singapore",
+    "airport": "Changi Airport"
+  },
+  {
+    "code": "NRT",
+    "city": "Tokyo",
+    "airport": "Narita International Airport"
+  },
+  {
+    "code": "ICN",
+    "city": "Seoul",
+    "airport": "Incheon International Airport"
+  }
+]

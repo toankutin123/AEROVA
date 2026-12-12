@@ -1,0 +1,83 @@
+{
+  "backend": [
+    {
+      "name": "com.airline.account.RoleFlowTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.analytics.AnalyticsServiceTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.auth.AuthFlowTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.booking.BookingV2FlowTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.flight.FlightOpsFlowTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.holidays.HolidayPaymentTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.payment.CommerceFlowTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.transfer.FlightTransferFlowTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.transfer.TransferFlowTest",
+      "tests": "16",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "totals": {
+    "tests": 83,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "browser": {
+    "bookingLinks": "passed",
+    "outgoing": "passed",
+    "incoming": "passed",
+    "recommendationChangesWithLuggage": "passed",
+    "editingLinkedTrip": "passed",
+    "mobile": "passed",
+    "pageErrors": []
+  },
+  "database": "H2; PostgreSQL Docker not executed in this environment"
+}

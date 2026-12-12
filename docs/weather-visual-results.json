@@ -1,0 +1,10 @@
+{
+  "passed": [
+    "rain and night modes render with actual WebGL",
+    "one persistent renderer after weather changes",
+    "390×844 canvas matches resized viewport",
+    "no uncaught JavaScript errors"
+  ],
+  "errors": [],
+  "fixtureNotice": "Weather conditions are mocked; WebGL rendering is real via SwiftShader."
+}

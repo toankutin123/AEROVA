@@ -1,0 +1,7 @@
+target
+data
+*.log
+.attach_pid*
+
+.env
+.env.*

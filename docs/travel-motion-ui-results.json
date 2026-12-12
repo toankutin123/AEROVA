@@ -1,0 +1,60 @@
+{
+  "mode": "Browser tests using intercepted sample API responses; no live database or real payment",
+  "findings": [
+    {
+      "check": "Holidays postcard filters, destination navigation, gallery, photo diary and quote configuration",
+      "result": "passed"
+    },
+    {
+      "check": "4-step booking: validation, Enter navigation, keyboard focus, compatible vehicles, fresh quote and server versions",
+      "result": "passed"
+    },
+    {
+      "check": "Arrival airport region reset, landing pickup time, conflict blocks confirmation until reload",
+      "result": "passed"
+    },
+    {
+      "check": "Existing linked request edits retain data and optimistic version",
+      "result": "passed"
+    },
+    {
+      "check": "Empty tickets and already accepted requests do not expose booking editor",
+      "result": "passed"
+    },
+    {
+      "check": "390px layouts, pause/resume and offscreen sticker animation pause",
+      "result": "passed"
+    },
+    {
+      "check": "320px layout and system reduced motion",
+      "result": "passed"
+    },
+    {
+      "check": "Driver sticker only displayed with assigned server driver; masked ID preserved",
+      "result": "passed"
+    },
+    {
+      "check": "No JavaScript runtime errors",
+      "result": "passed"
+    },
+    {
+      "check": "Final mobile banner contains full car, readable summary/vehicle data, diary reveal and My Combo postcard",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "build": {
+    "command": "npm run build",
+    "result": "passed",
+    "note": "Existing Three.js/app chunk-size warning"
+  },
+  "unitTests": {
+    "command": "node --test tests/*.test.mjs",
+    "passed": 18,
+    "failed": 0
+  },
+  "preserved": {
+    "homeAndFlight": "Byte-identical source to cinematic baseline",
+    "backendAndDocker": "Byte-identical source/config to cinematic baseline"
+  }
+}

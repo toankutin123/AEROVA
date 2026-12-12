@@ -1,0 +1,191 @@
+{
+  "dataset": "aerova-vietnam-large-v1",
+  "schemaVersion": 1,
+  "anchorDate": "2026-10-07",
+  "flightFrom": "2026-04-01",
+  "flightTo": "2027-04-30",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "synthetic": true,
+  "seed": 20261007,
+  "airports": {
+    "HAN": "Hà Nội",
+    "SGN": "TP. Hồ Chí Minh",
+    "DAD": "Đà Nẵng",
+    "PQC": "Phú Quốc",
+    "DLI": "Đà Lạt",
+    "HUI": "Huế",
+    "CXR": "Nha Trang",
+    "UIH": "Quy Nhơn",
+    "VCA": "Cần Thơ",
+    "HPH": "Hải Phòng",
+    "VDO": "Vân Đồn",
+    "VDH": "Đồng Hới",
+    "BMV": "Buôn Ma Thuột",
+    "VCL": "Chu Lai"
+  },
+  "routeCount": 56,
+  "slotsPerDay": 4,
+  "counts": {
+    "app_users": 418,
+    "holiday_packages": 42,
+    "flights": 88480,
+    "booking_orders": 3375,
+    "booking_passengers": 6635,
+    "flight_bookings": 4244,
+    "passenger_seats": 7635,
+    "payments": 5702,
+    "flight_tickets": 8004,
+    "flight_reviews": 3050,
+    "booking_events": 6750,
+    "payment_refunds": 272,
+    "flight_seats": 7635,
+    "holiday_orders": 1515,
+    "holiday_payments": 1515,
+    "holiday_order_events": 1512,
+    "holiday_reviews": 1025,
+    "driver_profiles": 18,
+    "transfer_requests": 1602,
+    "driver_activity": 3164,
+    "trip_reviews": 1558
+  },
+  "initializedSeatRows": 303360,
+  "drivers": [
+    {
+      "name": "Nguyễn Quốc Hùng (mẫu)",
+      "email": "driver.han.low@aerova.demo",
+      "region": "Hà Nội",
+      "tier": "LOW",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Trần Minh Khoa (mẫu)",
+      "email": "driver.han.medium@aerova.demo",
+      "region": "Hà Nội",
+      "tier": "MEDIUM",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Lê Hoàng Phúc (mẫu)",
+      "email": "driver.han.high@aerova.demo",
+      "region": "Hà Nội",
+      "tier": "HIGH",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Phạm Thanh Sơn (mẫu)",
+      "email": "driver.sgn.low@aerova.demo",
+      "region": "TP. Hồ Chí Minh",
+      "tier": "LOW",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Đỗ Hải Đăng (mẫu)",
+      "email": "driver.sgn.medium@aerova.demo",
+      "region": "TP. Hồ Chí Minh",
+      "tier": "MEDIUM",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Vũ Đức Tài (mẫu)",
+      "email": "driver.sgn.high@aerova.demo",
+      "region": "TP. Hồ Chí Minh",
+      "tier": "HIGH",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Hoàng Minh Quân (mẫu)",
+      "email": "driver.dad.low@aerova.demo",
+      "region": "Đà Nẵng",
+      "tier": "LOW",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Bùi Gia Khánh (mẫu)",
+      "email": "driver.dad.medium@aerova.demo",
+      "region": "Đà Nẵng",
+      "tier": "MEDIUM",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Đặng Tuấn Anh (mẫu)",
+      "email": "driver.dad.high@aerova.demo",
+      "region": "Đà Nẵng",
+      "tier": "HIGH",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Nguyễn Thành Đạt (mẫu)",
+      "email": "driver.pqc.low@aerova.demo",
+      "region": "Phú Quốc",
+      "tier": "LOW",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Lê Quốc Bảo (mẫu)",
+      "email": "driver.pqc.medium@aerova.demo",
+      "region": "Phú Quốc",
+      "tier": "MEDIUM",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Trần Hải Nam (mẫu)",
+      "email": "driver.pqc.high@aerova.demo",
+      "region": "Phú Quốc",
+      "tier": "HIGH",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Phạm Văn Duy (mẫu)",
+      "email": "driver.dli.low@aerova.demo",
+      "region": "Đà Lạt",
+      "tier": "LOW",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Đinh Đức Long (mẫu)",
+      "email": "driver.dli.medium@aerova.demo",
+      "region": "Đà Lạt",
+      "tier": "MEDIUM",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Mai Văn Hòa (mẫu)",
+      "email": "driver.dli.high@aerova.demo",
+      "region": "Đà Lạt",
+      "tier": "HIGH",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Nguyễn Minh Tâm (mẫu)",
+      "email": "driver.han.new@aerova.demo",
+      "region": "Hà Nội",
+      "tier": "NEW",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Lê Quang Huy (mẫu)",
+      "email": "driver.han.pending.17@aerova.demo",
+      "region": "Hà Nội",
+      "tier": "PENDING",
+      "password": "DriverDemo123!"
+    },
+    {
+      "name": "Trần Nhật Minh (mẫu)",
+      "email": "driver.han.pending.18@aerova.demo",
+      "region": "Hà Nội",
+      "tier": "PENDING",
+      "password": "DriverDemo123!"
+    }
+  ],
+  "primaryUser": {
+    "email": "bulk001@aerova.demo",
+    "password": "UserDemo123!",
+    "reviewablePnr": "LG00003375"
+  },
+  "notes": [
+    "Lịch bay, giá, nơi lưu trú, tài khoản, giấy tờ, thanh toán và đánh giá đều giả định để kiểm thử.",
+    "Ảnh địa danh là ảnh chụp thật; nguồn và giấy phép trong frontend/public/holidays/vietnam/CREDITS.json.",
+    "Chuyến chưa có booking tạo sơ đồ ghế theo cơ chế lười của hệ thống; các chuyến có booking có đủ 120 ghế.",
+    "Importer chỉ chèn thêm; khóa trùng gây rollback thay vì ghi đè dữ liệu người dùng."
+  ]
+}

@@ -1,0 +1,16 @@
+.flight-transfer-form { max-width:1100px; }
+.flight-transfer-form select { max-width:100%; }
+.flight-transfer-ticket { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; background:#f1f7f4; border:1px solid #dce9e1; padding:22px; border-radius:14px; margin-top:22px; }
+.flight-transfer-ticket small,.flight-transfer-ticket strong { display:block; }
+.flight-transfer-ticket small { color:#62766d; margin-bottom:7px; }
+.flight-transfer-ticket strong { color:#173e3a; overflow-wrap:anywhere; }
+.flight-transfer-timing { background:#edf4ef; padding:20px; border-radius:14px; margin-bottom:22px; }
+.flight-transfer-timing h2 { margin:8px 0; }
+.flight-transfer-vehicles { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:20px 0; }
+.flight-transfer-vehicles label { padding:20px; border:1px solid #d5dfdb; border-radius:14px; cursor:pointer; display:grid; grid-template-columns:20px minmax(0,1fr); gap:10px; }
+.flight-transfer-vehicles label.selected { border:2px solid #166c66; background:#f0f7f3; padding:19px; }
+.flight-transfer-vehicles input[type=radio] { width:18px; height:18px; margin:0; align-self:center; }
+.flight-transfer-vehicles small,.flight-transfer-vehicles b { grid-column:2; }
+.flight-transfer-vehicles strong span { font-size:11px; padding:4px 8px; border-radius:20px; background:#166c66; color:white; margin-left:6px; }
+.flight-transfer-total { display:flex; align-items:center; justify-content:space-between; padding:20px 0; font-size:20px; }
+@media(max-width:650px) { .flight-transfer-ticket,.flight-transfer-vehicles { grid-template-columns:1fr; } .flight-transfer-form .transfer-direction { display:flex; flex-wrap:wrap; } .flight-transfer-form .transfer-direction button { flex:1; min-width:130px; } }

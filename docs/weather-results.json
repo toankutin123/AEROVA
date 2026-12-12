@@ -1,0 +1,19 @@
+{
+  "passed": [
+    "GPS → Hanoi weather and light rain without lightning",
+    "local clock uses API timezone",
+    "clock advances without weather refetch",
+    "automatic refresh after 10 minutes",
+    "manual preview clearly marked; automatic mode restores real data",
+    "WMO thunder activates storm",
+    "night uses clear-night description and night scene",
+    "network failure retains labeled last data; stale data does not drive scene",
+    "manual city switches location and timezone, without reverse geocoding",
+    "moving location updates weather; reverse lookup failure does not invent a city",
+    "weather card does not overlap booking form at 320, 390, 768px",
+    "no unhandled JavaScript errors",
+    "denied GPS falls back to explicit city; saved city needs no permission or GPS lookup"
+  ],
+  "errors": [],
+  "fixtureNotice": "Weather API and browser coordinates are simulated for deterministic tests. These are not current observations."
+}

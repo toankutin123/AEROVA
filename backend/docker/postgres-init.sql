@@ -1,0 +1,2 @@
+-- Deprecated entry point. Compose now mounts schema, static data and views directly.
+-- See DOCKER-SETUP.md; no pgcrypto extension is needed (encryption is in Java).

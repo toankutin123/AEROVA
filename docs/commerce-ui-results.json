@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "results": [
+    "Admin dashboard with charts and live API",
+    "Dashboard 7-day filter",
+    "Admin bookings",
+    "Admin payments",
+    "Admin reviews",
+    "Notification date/category UI",
+    {
+      "mobileOverflow": false
+    },
+    "Customer book and pay demo through UI",
+    "Customer flight history",
+    "Completed-trip review through UI",
+    {
+      "mobileFlightsOverflow": false
+    }
+  ],
+  "errors": []
+}

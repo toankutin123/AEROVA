@@ -1,0 +1,9 @@
+{
+  "passed": [
+    "city/route selection, km fare, region reset, both directions, mobile and booking snapshot",
+    "driver accepts and completes trip without pickup code",
+    "admin changes km rate; existing trip payment keeps booked total",
+    "driver area registration and admin regional display"
+  ],
+  "errors": []
+}

@@ -1,0 +1,28 @@
+{
+  "suites": [
+    {
+      "name": "com.airline.TransferFlowTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.RoleFlowTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "com.airline.AuthFlowTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "command": "mvn -o -Djava.version=17 test",
+  "runtime": "JDK 17; project default JDK 21",
+  "totalTests": 19
+}

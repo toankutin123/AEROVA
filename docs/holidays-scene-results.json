@@ -1,0 +1,9 @@
+{
+  "passed": [
+    "Home → Holidays preserves original canvas",
+    "no GPU draw calls while opaque Holidays page is open",
+    "Home rendering resumes after returning",
+    "no uncaught JavaScript errors"
+  ],
+  "errors": []
+}

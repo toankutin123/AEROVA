@@ -1,0 +1,16 @@
+{
+  "passed": [
+    "9 demo accounts and 5 driver profiles load",
+    "admin reviews documents and confirms phone before approval",
+    "customer menu, booking, airport address synchronization and waiting-order editing",
+    "driver acceptance unlocks contact; customer receives only masked identity",
+    "in-app notification opens the correct trip and marks read",
+    "driver full lifecycle and wrong/correct pickup-code handling",
+    "admin resolves suspended-driver trip and reopens assignment",
+    "approved applicant can enable availability and see matching DAD jobs",
+    "complete driver application with six image uploads, documents and vehicle",
+    "forms, cards, admin tables and navigation fit mobile widths",
+    "no uncaught JavaScript errors"
+  ],
+  "errors": []
+}

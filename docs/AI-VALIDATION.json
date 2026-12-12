@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-07",
+  "backend": {
+    "fullSuite": {
+      "tests": 119,
+      "failures": 0,
+      "errors": 0
+    },
+    "aiExpansionTests": 10,
+    "travelHistoryTests": 6,
+    "providerHttpTests": 4,
+    "java": 21,
+    "jarBuild": "passed",
+    "database": "H2 test fixtures; midnight revenue and refunds verified in a JVM at America/Argentina/Buenos_Aires"
+  },
+  "frontend": {
+    "unitTests": 28,
+    "failures": 0,
+    "productionBuild": "passed",
+    "browser": {
+      "mode": "Production Vite preview, API fixtures (backend workflows verified separately with MockMvc)",
+      "checks": [
+        {
+          "check": "Lịch sử opt-in riêng, xem ngữ cảnh, nguồn trên trả lời, lưu qua reload và tắt",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách desktop không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Lập kế hoạch dài, đề xuất chưa tự lưu, xác nhận/sửa/tắt bộ nhớ, reload hội thoại và xóa lịch sử",
+          "result": "passed"
+        },
+        {
+          "check": "Bảng khách hàng trong kỳ hiển thị tổng thu, hoàn tiền, thực chi và lượt thanh toán",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin desktop không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Trợ lý admin, bộ chọn kỳ, nguồn thống kê, đầy đủ tuyến xuất phát/đến, không tự gửi thông báo",
+          "result": "passed"
+        },
+        {
+          "check": "Card tài xế phân tích và admin chủ động gửi góp ý",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách 320 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin 320 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI khách 768 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "AI admin 768 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Chưa cấu hình key: trạng thái rõ ràng và không gửi request lỗi",
+          "result": "passed"
+        },
+        {
+          "check": "Bong bóng AI 390 không tràn ngang",
+          "result": "passed"
+        },
+        {
+          "check": "Bong bóng di động dùng chung luồng kế hoạch quốc tế",
+          "result": "passed"
+        }
+      ]
+    }
+  },
+  "featuresVerified": [
+    "Travel context requires separate opt-in; default disabled and gated by master personalization",
+    "Only owner aggregate spending/routes/completed holidays sent to provider; no PNR/contact data",
+    "Consent persists; disabled context does not contain summary; CSRF and authentication enforced",
+    "Unpaid/full-refunded flights do not create completed-travel trends",
+    "Customer ranking uses selected payment/refund dates; emails stripped from AI context"
+  ],
+  "limits": [
+    "OpenRouter network calls mocked/local HTTP server; no live API call using user key",
+    "Docker Desktop and existing PostgreSQL volume not run in this environment",
+    "International travel estimates do not include live web lookup"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "passed": [
+    "protected page redirects to login",
+    "required-field validation",
+    "register creates real account",
+    "wrong password rejected",
+    "login returns to original protected page",
+    "refresh keeps HttpOnly session",
+    "logout invalidates server session",
+    "remember email without saving password",
+    "forgot and reset work with real one-time token",
+    "new password logs in",
+    "320px layout scrolls without horizontal overflow",
+    "network error displays retryable feedback",
+    "no uncaught browser errors"
+  ],
+  "errors": []
+}

@@ -1,10 +1,17 @@
 **/node_modules/
-**/target/
 **/dist/
+**/target/
+/backend/data/
 **/.env
+**/.env.local
+**/*.log
+.idea/
+.vscode/
+
+/backups/
+
+# Local secrets and generated data
 **/.env.*
 !**/.env.example
-/backend/data/
 **/*.key
-**/*.log
 /backend/src/main/resources/demo/aerova-vietnam-large.json

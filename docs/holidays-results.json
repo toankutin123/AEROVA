@@ -1,0 +1,20 @@
+{
+  "passed": [
+    "Holidays route loads 3 packages and local images",
+    "category, budget and price sorting",
+    "search applies URL parameters; empty state clears conflicting filters",
+    "detail preserves dates/party/origin and correct total",
+    "room-night upgrade and transfer update itemized total",
+    "occupancy adjusts to minimum rooms, prevents overcapacity",
+    "destination gallery changes image",
+    "review dialog and downloadable non-booking plan",
+    "reviewed configuration survives refresh through URL",
+    "conditions accordion",
+    "detail at 320,390,768px; mobile price bar works",
+    "listing responsive without horizontal overflow",
+    "unknown package has a useful recovery page",
+    "mobile home entry to Holidays, existing homepage stays responsive",
+    "no uncaught JavaScript errors"
+  ],
+  "errors": []
+}

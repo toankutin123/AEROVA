@@ -1,0 +1,16 @@
+[
+  {
+    "name": "com.airline.AuthFlowTest",
+    "tests": "5",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "com.airline.RoleFlowTest",
+    "tests": "5",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0"
+  }
+]

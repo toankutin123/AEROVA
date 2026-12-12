@@ -1,0 +1,150 @@
+[
+  {
+    "id": "danang",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Một chút nắng, một khoảng trời riêng.",
+    "short": "Chạm biển, chạm bình yên.",
+    "nights": 2,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Gia đình",
+      "Cuối tuần"
+    ],
+    "stay": "Coastal Stay",
+    "stayNote": "Ý tưởng khách sạn ven biển",
+    "roomRate": 1690000,
+    "flights": {
+      "HAN": 2000000,
+      "SGN": 1700000
+    },
+    "discount": 400000,
+    "roomUpgrade": 450000,
+    "transfer": 350000,
+    "accent": "THE COASTAL EDIT",
+    "description": "Những buổi sáng chậm bên biển, một ly cà phê nhìn ra thành phố và thật nhiều thời gian dành cho nhau.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Hạ cánh, nhận phòng và dành buổi chiều đi dạo bên biển.",
+      "Tự do khám phá thành phố, thưởng thức món địa phương hoặc nghỉ ngơi.",
+      "Ăn sáng, trả phòng và trở về với một chút nắng trong hành lý."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "phuquoc",
+    "city": "Phú Quốc",
+    "airport": "PQC",
+    "title": "Để mọi vội vàng ở lại phía sau.",
+    "short": "Một hòn đảo, nhiều khoảng lặng.",
+    "nights": 3,
+    "image": "/holidays/phuquoc-beach.jpg",
+    "gallery": [
+      "/holidays/phuquoc-beach.jpg",
+      "/holidays/phuquoc.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cặp đôi",
+      "Gia đình"
+    ],
+    "stay": "Island Retreat",
+    "stayNote": "Ý tưởng khu nghỉ dưỡng trên đảo",
+    "roomRate": 1500000,
+    "flights": {
+      "HAN": 2200000,
+      "SGN": 1500000
+    },
+    "discount": 700000,
+    "roomUpgrade": 600000,
+    "transfer": 450000,
+    "accent": "THE ISLAND ESCAPE",
+    "description": "Một kỳ nghỉ để thảnh thơi hơn. Ngắm hoàng hôn, đón gió biển và dành trọn những ngày không cần vội.",
+    "coords": "10.2289,103.9572",
+    "itinerary": [
+      "Đến đảo, nhận phòng và đón hoàng hôn đầu tiên.",
+      "Dành một ngày bên biển, tự do lựa chọn những trải nghiệm bạn thích.",
+      "Khám phá hương vị địa phương hoặc tận hưởng thời gian nghỉ ngơi.",
+      "Ăn sáng, trả phòng và di chuyển tới sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dalat",
+    "city": "Đà Lạt",
+    "airport": "DLI",
+    "title": "Đi tìm một nhịp sống dịu dàng hơn.",
+    "short": "Hẹn nhau giữa những đồi thông.",
+    "nights": 2,
+    "image": "/holidays/dalat.jpg",
+    "gallery": [
+      "/holidays/dalat.jpg"
+    ],
+    "tags": [
+      "Cặp đôi",
+      "Cuối tuần",
+      "Thiên nhiên"
+    ],
+    "stay": "Pine House",
+    "stayNote": "Ý tưởng nơi lưu trú giữa sắc xanh",
+    "roomRate": 1200000,
+    "flights": {
+      "HAN": 2300000,
+      "SGN": 1400000
+    },
+    "discount": 300000,
+    "roomUpgrade": 350000,
+    "transfer": 400000,
+    "accent": "THE HIGHLAND WEEKEND",
+    "description": "Không khí mát lành, những hàng thông và một cuốn sách còn đọc dở. Đôi khi, chỉ cần đi chậm lại.",
+    "coords": "11.9404,108.4583",
+    "itinerary": [
+      "Hạ cánh tại Liên Khương, di chuyển về nơi lưu trú và nghỉ ngơi.",
+      "Dạo hồ, ghé quán cà phê và tự do khám phá những khoảng xanh.",
+      "Bữa sáng thong thả, trả phòng rồi ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "danang-draft",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Bản nháp kiểm tra quản trị",
+    "short": "Chạm biển, chạm bình yên.",
+    "nights": 2,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Gia đình",
+      "Cuối tuần"
+    ],
+    "stay": "Coastal Stay",
+    "stayNote": "Ý tưởng khách sạn ven biển",
+    "roomRate": 1690000,
+    "flights": {
+      "HAN": 2000000,
+      "SGN": 1700000
+    },
+    "discount": 400000,
+    "roomUpgrade": 450000,
+    "transfer": 350000,
+    "accent": "THE COASTAL EDIT",
+    "description": "Những buổi sáng chậm bên biển, một ly cà phê nhìn ra thành phố và thật nhiều thời gian dành cho nhau.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Hạ cánh, nhận phòng và dành buổi chiều đi dạo bên biển.",
+      "Tự do khám phá thành phố, thưởng thức món địa phương hoặc nghỉ ngơi.",
+      "Ăn sáng, trả phòng và trở về với một chút nắng trong hành lý."
+    ],
+    "enabled": false
+  }
+]

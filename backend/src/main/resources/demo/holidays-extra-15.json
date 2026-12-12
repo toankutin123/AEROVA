@@ -1,0 +1,563 @@
+[
+  {
+    "id": "danang-budget",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Biển xanh tiết kiệm",
+    "short": "Biển xanh tiết kiệm.",
+    "nights": 1,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cuối tuần"
+    ],
+    "stay": "Biển xanh tiết kiệm Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 650000,
+    "flights": {
+      "HAN": 1400000,
+      "SGN": 1100000
+    },
+    "discount": 250000,
+    "roomUpgrade": 200000,
+    "transfer": 300000,
+    "accent": "DEMO COLLECTION / 01",
+    "description": "Combo mẫu biển xanh tiết kiệm tại Đà Nẵng, gồm 1 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Đến Đà Nẵng, nhận phòng và nghỉ ngơi.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "danang-family",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Gia đình bên biển",
+    "short": "Gia đình bên biển.",
+    "nights": 2,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Gia đình"
+    ],
+    "stay": "Gia đình bên biển Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1000000,
+    "flights": {
+      "HAN": 2700000,
+      "SGN": 2000000
+    },
+    "discount": 400000,
+    "roomUpgrade": 350000,
+    "transfer": 350000,
+    "accent": "DEMO COLLECTION / 02",
+    "description": "Combo mẫu gia đình bên biển tại Đà Nẵng, gồm 2 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Đến Đà Nẵng, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "danang-romance",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Hẹn hò bên sóng",
+    "short": "Hẹn hò bên sóng.",
+    "nights": 3,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cặp đôi"
+    ],
+    "stay": "Hẹn hò bên sóng Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1800000,
+    "flights": {
+      "HAN": 2100000,
+      "SGN": 1700000
+    },
+    "discount": 600000,
+    "roomUpgrade": 500000,
+    "transfer": 350000,
+    "accent": "DEMO COLLECTION / 03",
+    "description": "Combo mẫu hẹn hò bên sóng tại Đà Nẵng, gồm 3 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Đến Đà Nẵng, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "danang-longstay",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Một tuần chạm biển",
+    "short": "Một tuần chạm biển.",
+    "nights": 6,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Gia đình",
+      "Thiên nhiên"
+    ],
+    "stay": "Một tuần chạm biển Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1150000,
+    "flights": {
+      "HAN": 1800000,
+      "SGN": 1500000
+    },
+    "discount": 900000,
+    "roomUpgrade": 300000,
+    "transfer": 0,
+    "accent": "DEMO COLLECTION / 04",
+    "description": "Combo mẫu một tuần chạm biển tại Đà Nẵng, gồm 6 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Đến Đà Nẵng, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 5: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 6: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "danang-premium",
+    "city": "Đà Nẵng",
+    "airport": "DAD",
+    "title": "Kỳ nghỉ biển cao cấp",
+    "short": "Kỳ nghỉ biển cao cấp.",
+    "nights": 4,
+    "image": "/holidays/danang.jpg",
+    "gallery": [
+      "/holidays/danang.jpg",
+      "/holidays/danang-beach.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cặp đôi"
+    ],
+    "stay": "Kỳ nghỉ biển cao cấp Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 3500000,
+    "flights": {
+      "HAN": 2500000,
+      "SGN": 2200000
+    },
+    "discount": 1200000,
+    "roomUpgrade": 1000000,
+    "transfer": 500000,
+    "accent": "DEMO COLLECTION / 05",
+    "description": "Combo mẫu kỳ nghỉ biển cao cấp tại Đà Nẵng, gồm 4 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "16.0544,108.2022",
+    "itinerary": [
+      "Đến Đà Nẵng, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Đà Nẵng hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "phuquoc-budget",
+    "city": "Phú Quốc",
+    "airport": "PQC",
+    "title": "Đảo xanh vừa túi tiền",
+    "short": "Đảo xanh vừa túi tiền.",
+    "nights": 2,
+    "image": "/holidays/phuquoc-beach.jpg",
+    "gallery": [
+      "/holidays/phuquoc-beach.jpg",
+      "/holidays/phuquoc.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cuối tuần"
+    ],
+    "stay": "Đảo xanh vừa túi tiền Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 700000,
+    "flights": {
+      "HAN": 1900000,
+      "SGN": 1200000
+    },
+    "discount": 400000,
+    "roomUpgrade": 250000,
+    "transfer": 400000,
+    "accent": "DEMO COLLECTION / 06",
+    "description": "Combo mẫu đảo xanh vừa túi tiền tại Phú Quốc, gồm 2 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "10.2289,103.9572",
+    "itinerary": [
+      "Đến Phú Quốc, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "phuquoc-family",
+    "city": "Phú Quốc",
+    "airport": "PQC",
+    "title": "Cả nhà ra đảo",
+    "short": "Cả nhà ra đảo.",
+    "nights": 4,
+    "image": "/holidays/phuquoc-beach.jpg",
+    "gallery": [
+      "/holidays/phuquoc-beach.jpg",
+      "/holidays/phuquoc.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Gia đình"
+    ],
+    "stay": "Cả nhà ra đảo Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1600000,
+    "flights": {
+      "HAN": 2300000,
+      "SGN": 1600000
+    },
+    "discount": 800000,
+    "roomUpgrade": 500000,
+    "transfer": 450000,
+    "accent": "DEMO COLLECTION / 07",
+    "description": "Combo mẫu cả nhà ra đảo tại Phú Quốc, gồm 4 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "10.2289,103.9572",
+    "itinerary": [
+      "Đến Phú Quốc, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "phuquoc-honeymoon",
+    "city": "Phú Quốc",
+    "airport": "PQC",
+    "title": "Tuần trăng mật trên đảo",
+    "short": "Tuần trăng mật trên đảo.",
+    "nights": 5,
+    "image": "/holidays/phuquoc-beach.jpg",
+    "gallery": [
+      "/holidays/phuquoc-beach.jpg",
+      "/holidays/phuquoc.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cặp đôi"
+    ],
+    "stay": "Tuần trăng mật trên đảo Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 2800000,
+    "flights": {
+      "HAN": 2700000,
+      "SGN": 1900000
+    },
+    "discount": 1000000,
+    "roomUpgrade": 800000,
+    "transfer": 600000,
+    "accent": "DEMO COLLECTION / 08",
+    "description": "Combo mẫu tuần trăng mật trên đảo tại Phú Quốc, gồm 5 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "10.2289,103.9572",
+    "itinerary": [
+      "Đến Phú Quốc, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 5: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "phuquoc-premium",
+    "city": "Phú Quốc",
+    "airport": "PQC",
+    "title": "Hoàng hôn nghỉ dưỡng",
+    "short": "Hoàng hôn nghỉ dưỡng.",
+    "nights": 3,
+    "image": "/holidays/phuquoc-beach.jpg",
+    "gallery": [
+      "/holidays/phuquoc-beach.jpg",
+      "/holidays/phuquoc.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Cặp đôi",
+      "Thiên nhiên"
+    ],
+    "stay": "Hoàng hôn nghỉ dưỡng Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 2000000,
+    "flights": {
+      "HAN": 2200000,
+      "SGN": 1600000
+    },
+    "discount": 400000,
+    "roomUpgrade": 650000,
+    "transfer": 450000,
+    "accent": "DEMO COLLECTION / 09",
+    "description": "Combo mẫu hoàng hôn nghỉ dưỡng tại Phú Quốc, gồm 3 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "10.2289,103.9572",
+    "itinerary": [
+      "Đến Phú Quốc, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "phuquoc-longstay",
+    "city": "Phú Quốc",
+    "airport": "PQC",
+    "title": "Bảy đêm giữa biển xanh",
+    "short": "Bảy đêm giữa biển xanh.",
+    "nights": 7,
+    "image": "/holidays/phuquoc-beach.jpg",
+    "gallery": [
+      "/holidays/phuquoc-beach.jpg",
+      "/holidays/phuquoc.jpg"
+    ],
+    "tags": [
+      "Biển",
+      "Gia đình",
+      "Thiên nhiên"
+    ],
+    "stay": "Bảy đêm giữa biển xanh Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1300000,
+    "flights": {
+      "HAN": 2100000,
+      "SGN": 1400000
+    },
+    "discount": 0,
+    "roomUpgrade": 400000,
+    "transfer": 450000,
+    "accent": "DEMO COLLECTION / 10",
+    "description": "Combo mẫu bảy đêm giữa biển xanh tại Phú Quốc, gồm 7 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "10.2289,103.9572",
+    "itinerary": [
+      "Đến Phú Quốc, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 5: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 6: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 7: tự do khám phá Phú Quốc hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dalat-budget",
+    "city": "Đà Lạt",
+    "airport": "DLI",
+    "title": "Một đêm giữa đồi thông",
+    "short": "Một đêm giữa đồi thông.",
+    "nights": 1,
+    "image": "/holidays/dalat.jpg",
+    "gallery": [
+      "/holidays/dalat.jpg"
+    ],
+    "tags": [
+      "Thiên nhiên",
+      "Cuối tuần"
+    ],
+    "stay": "Một đêm giữa đồi thông Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 550000,
+    "flights": {
+      "HAN": 1700000,
+      "SGN": 900000
+    },
+    "discount": 200000,
+    "roomUpgrade": 150000,
+    "transfer": 300000,
+    "accent": "DEMO COLLECTION / 11",
+    "description": "Combo mẫu một đêm giữa đồi thông tại Đà Lạt, gồm 1 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "11.9404,108.4583",
+    "itinerary": [
+      "Đến Đà Lạt, nhận phòng và nghỉ ngơi.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dalat-family",
+    "city": "Đà Lạt",
+    "airport": "DLI",
+    "title": "Gia đình giữa rừng thông",
+    "short": "Gia đình giữa rừng thông.",
+    "nights": 3,
+    "image": "/holidays/dalat.jpg",
+    "gallery": [
+      "/holidays/dalat.jpg"
+    ],
+    "tags": [
+      "Thiên nhiên",
+      "Gia đình"
+    ],
+    "stay": "Gia đình giữa rừng thông Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1100000,
+    "flights": {
+      "HAN": 2200000,
+      "SGN": 1300000
+    },
+    "discount": 450000,
+    "roomUpgrade": 300000,
+    "transfer": 400000,
+    "accent": "DEMO COLLECTION / 12",
+    "description": "Combo mẫu gia đình giữa rừng thông tại Đà Lạt, gồm 3 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "11.9404,108.4583",
+    "itinerary": [
+      "Đến Đà Lạt, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dalat-romance",
+    "city": "Đà Lạt",
+    "airport": "DLI",
+    "title": "Hẹn nhau mùa sương",
+    "short": "Hẹn nhau mùa sương.",
+    "nights": 2,
+    "image": "/holidays/dalat.jpg",
+    "gallery": [
+      "/holidays/dalat.jpg"
+    ],
+    "tags": [
+      "Thiên nhiên",
+      "Cặp đôi",
+      "Cuối tuần"
+    ],
+    "stay": "Hẹn nhau mùa sương Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 1500000,
+    "flights": {
+      "HAN": 2300000,
+      "SGN": 1500000
+    },
+    "discount": 500000,
+    "roomUpgrade": 450000,
+    "transfer": 400000,
+    "accent": "DEMO COLLECTION / 13",
+    "description": "Combo mẫu hẹn nhau mùa sương tại Đà Lạt, gồm 2 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "11.9404,108.4583",
+    "itinerary": [
+      "Đến Đà Lạt, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dalat-workation",
+    "city": "Đà Lạt",
+    "airport": "DLI",
+    "title": "Năm đêm sống chậm",
+    "short": "Năm đêm sống chậm.",
+    "nights": 5,
+    "image": "/holidays/dalat.jpg",
+    "gallery": [
+      "/holidays/dalat.jpg"
+    ],
+    "tags": [
+      "Thiên nhiên"
+    ],
+    "stay": "Năm đêm sống chậm Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 900000,
+    "flights": {
+      "HAN": 2200000,
+      "SGN": 1300000
+    },
+    "discount": 0,
+    "roomUpgrade": 0,
+    "transfer": 400000,
+    "accent": "DEMO COLLECTION / 14",
+    "description": "Combo mẫu năm đêm sống chậm tại Đà Lạt, gồm 5 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "11.9404,108.4583",
+    "itinerary": [
+      "Đến Đà Lạt, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 5: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  },
+  {
+    "id": "dalat-premium",
+    "city": "Đà Lạt",
+    "airport": "DLI",
+    "title": "Biệt thự giữa sắc xanh",
+    "short": "Biệt thự giữa sắc xanh.",
+    "nights": 4,
+    "image": "/holidays/dalat.jpg",
+    "gallery": [
+      "/holidays/dalat.jpg"
+    ],
+    "tags": [
+      "Thiên nhiên",
+      "Gia đình",
+      "Cặp đôi"
+    ],
+    "stay": "Biệt thự giữa sắc xanh Stay",
+    "stayNote": "Nơi lưu trú giả định để thử combo",
+    "roomRate": 3200000,
+    "flights": {
+      "HAN": 2600000,
+      "SGN": 1800000
+    },
+    "discount": 1000000,
+    "roomUpgrade": 900000,
+    "transfer": 600000,
+    "accent": "DEMO COLLECTION / 15",
+    "description": "Combo mẫu biệt thự giữa sắc xanh tại Đà Lạt, gồm 4 đêm lưu trú. Giá và dịch vụ giả định để kiểm tra tìm kiếm, số phòng, nâng hạng và chi phí đưa đón.",
+    "coords": "11.9404,108.4583",
+    "itinerary": [
+      "Đến Đà Lạt, nhận phòng và nghỉ ngơi.",
+      "Ngày 2: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 3: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ngày 4: tự do khám phá Đà Lạt hoặc nghỉ ngơi tại nơi lưu trú.",
+      "Ăn sáng, trả phòng và ra sân bay."
+    ],
+    "enabled": true
+  }
+]

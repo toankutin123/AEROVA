@@ -1,0 +1,52 @@
+{
+  "mode": "Browser UI checks with intercepted sample API responses; no live database or actual payment",
+  "findings": [
+    {
+      "check": "WebGL globe, animation pause/resume, passenger flow and interactive seat",
+      "result": "passed"
+    },
+    {
+      "check": "Image expands into correct combo detail; transition ends; gallery remains usable",
+      "result": "passed"
+    },
+    {
+      "check": "Boarding reveal after server confirms payment, real ticket number, once per session",
+      "result": "passed"
+    },
+    {
+      "check": "Vehicle moves to updated server status; no simulated GPS position",
+      "result": "passed"
+    },
+    {
+      "check": "Admin route selection, accurate animated KPI and keyboard chart tooltip",
+      "result": "passed"
+    },
+    {
+      "check": "Mobile layouts, menu Escape and system reduced motion",
+      "result": "passed"
+    },
+    {
+      "check": "JavaScript runtime errors",
+      "result": "none"
+    },
+    {
+      "check": "Boarding envelope removed; toggling motion does not replay; refunded holiday loses confirmation stamp",
+      "result": "passed"
+    },
+    {
+      "check": "Full-width airport fields and functional mobile cabin without horizontal overflow",
+      "result": "passed"
+    }
+  ],
+  "errors": [],
+  "build": {
+    "command": "npm run build",
+    "result": "passed",
+    "warning": "Existing Vite chunk size warning remains for Three.js and the application bundle."
+  },
+  "existingTests": {
+    "command": "node --test tests/*.test.mjs",
+    "passed": 18,
+    "failed": 0
+  }
+}

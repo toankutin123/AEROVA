@@ -1,0 +1,26 @@
+{
+  "passed": [
+    "destination fills original booking form",
+    "destination filters",
+    "flight filters, route selection and search results",
+    "honest empty state for unsupported routes",
+    "cabin selection fills form",
+    "sample assistant validates, suggests and links to search",
+    "unsupported assistant requests show limitations",
+    "FAQ opens by native interaction",
+    "320, 390 and 768px without horizontal overflow",
+    "no uncaught UI errors; reduced-motion and no-WebGL fallback",
+    "real WebGL resize from 963×670 to 1908×947 fills viewport",
+    "storm rendering at expanded viewport",
+    "scroll resume and login round trip preserve one renderer",
+    "no uncaught WebGL errors"
+  ],
+  "dimensions": {
+    "width": 1908,
+    "height": 947,
+    "bufferWidth": 1908,
+    "bufferHeight": 947
+  },
+  "errors": [],
+  "realErrors": []
+}

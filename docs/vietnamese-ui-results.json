@@ -1,0 +1,209 @@
+{
+  "mode": "Kiểm tra trình duyệt với API mẫu; không thanh toán thật hoặc truy cập database thật",
+  "findings": [
+    {
+      "check": "Font tiêu đề nghiêng tiếng Việt tải tại chỗ",
+      "fonts": {
+        "font": "\"Noto Serif\", \"Times New Roman\", serif",
+        "style": "italic",
+        "lineHeight": "78.5664px",
+        "faces": [
+          {
+            "family": "Noto Sans",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Sans",
+            "style": "normal"
+          },
+          {
+            "family": "Noto Serif",
+            "style": "italic"
+          },
+          {
+            "family": "Noto Serif",
+            "style": "italic"
+          },
+          {
+            "family": "Noto Serif",
+            "style": "italic"
+          },
+          {
+            "family": "Noto Serif",
+            "style": "normal"
+          }
+        ]
+      },
+      "result": "passed"
+    },
+    {
+      "check": "Chọn chuyến, nhập hành khách và ghế 4B sau Việt hóa",
+      "result": "passed"
+    },
+    {
+      "check": "Thanh toán phản hồi API mẫu thành công, mã vé vẫn hiển thị",
+      "result": "passed"
+    },
+    {
+      "check": "Bố cục và nhãn tiếng Việt /holidays 1440",
+      "result": "passed"
+    },
+    {
+      "check": "Bố cục và nhãn tiếng Việt /holidays/danang 1440",
+      "result": "passed"
+    },
+    {
+      "check": "Bố cục và nhãn tiếng Việt /transfers 1440",
+      "result": "passed"
+    },
+    {
+      "check": "Bố cục và nhãn tiếng Việt /holiday-orders 1440",
+      "result": "passed"
+    },
+    {
+      "check": "Bố cục và nhãn tiếng Việt /my-trips 1440",
+      "result": "passed"
+    },
+    {
+      "check": "Bố cục và nhãn tiếng Việt / 1440",
+      "result": "passed"
+    },
+    {
+      "check": "Quản trị tiếng Việt /admin",
+      "result": "passed"
+    },
+    {
+      "check": "Quản trị tiếng Việt /admin/users",
+      "result": "passed"
+    },
+    {
+      "check": "Quản trị tiếng Việt /admin/holidays",
+      "result": "passed"
+    },
+    {
+      "check": "Quản trị tiếng Việt /admin/vouchers",
+      "result": "passed"
+    },
+    {
+      "check": "Quản trị tiếng Việt /admin/flights",
+      "result": "passed"
+    },
+    {
+      "check": "Bộ lọc vai trò tiếng Việt giữ đúng giá trị USER",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /flights 320",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /holidays 320",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /my-trips 320",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang / 320",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /flights 390",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /holidays 390",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /my-trips 390",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang / 390",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /flights 768",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /holidays 768",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang /my-trips 768",
+      "result": "passed"
+    },
+    {
+      "check": "Không tràn ngang / 768",
+      "result": "passed"
+    },
+    {
+      "check": "Biểu mẫu xác thực tiếng Việt /login",
+      "result": "passed"
+    },
+    {
+      "check": "Biểu mẫu xác thực tiếng Việt /register",
+      "result": "passed"
+    },
+    {
+      "check": "Biểu mẫu xác thực tiếng Việt /forgot-password",
+      "result": "passed"
+    },
+    {
+      "check": "Lỗi JavaScript trong các trang kiểm tra",
+      "result": "none"
+    },
+    {
+      "check": "Nút điều hướng tiếng Việt không gập dòng 320",
+      "result": "passed",
+      "header": {
+        "height": 72,
+        "buttonHeight": 34,
+        "text": "Chuyến đi",
+        "brandRight": 44,
+        "actionsLeft": 89.09375
+      }
+    },
+    {
+      "check": "Nút điều hướng tiếng Việt không gập dòng 390",
+      "result": "passed",
+      "header": {
+        "height": 72,
+        "buttonHeight": 34,
+        "text": "Chuyến đi",
+        "brandRight": 102,
+        "actionsLeft": 159.09375
+      }
+    },
+    {
+      "check": "Nút điều hướng tiếng Việt không gập dòng 768",
+      "result": "passed",
+      "header": {
+        "height": 72,
+        "buttonHeight": 34,
+        "text": "Chuyến đi",
+        "brandRight": 100,
+        "actionsLeft": 473.09375
+      }
+    }
+  ],
+  "errors": [],
+  "unitTests": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  "fontCoverage": {
+    "vietnameseLetters": 102,
+    "notoSansNormal": "passed",
+    "notoSerifNormal": "passed",
+    "notoSerifItalic": "passed"
+  }
+}

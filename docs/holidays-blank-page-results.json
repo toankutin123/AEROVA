@@ -1,0 +1,351 @@
+{
+  "baseline": [
+    {
+      "name": "valid",
+      "errors": [],
+      "rootChildren": 1,
+      "title": "Vé bay & kỳ nghỉ — AEROVA"
+    },
+    {
+      "name": "null-response",
+      "errors": [
+        "Cannot read properties of null (reading 'length')"
+      ],
+      "rootChildren": 0,
+      "title": "Vé bay & kỳ nghỉ — AEROVA"
+    },
+    {
+      "name": "missing-tags",
+      "errors": [
+        "p.tags is not iterable"
+      ],
+      "rootChildren": 0,
+      "title": "Vé bay & kỳ nghỉ — AEROVA"
+    }
+  ],
+  "after": {
+    "mode": "Production Vite preview; intercepted sample API; WebGL disabled; no live user database",
+    "checks": [
+      {
+        "check": "valid",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "missing-tags",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "null-response",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "wrong-envelope",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "invalid-price",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "empty-catalog",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "api-unavailable",
+        "rootVisible": true,
+        "noRuntimeErrors": true,
+        "noHiddenWebGL": true,
+        "result": "passed"
+      },
+      {
+        "check": "React render error shown and retry remounts valid application",
+        "result": "passed"
+      },
+      {
+        "check": "Missing main bundle shows readable load failure",
+        "result": "passed"
+      },
+      {
+        "check": "Readable catalog error, no horizontal overflow 320",
+        "result": "passed"
+      },
+      {
+        "check": "Readable catalog error, no horizontal overflow 390",
+        "result": "passed"
+      },
+      {
+        "check": "Readable catalog error, no horizontal overflow 768",
+        "result": "passed"
+      }
+    ]
+  },
+  "nginx": {
+    "server": "Nginx 1.28.0, external TCP port 5173 -> internal port 18080 (unprivileged substitute for container port 80)",
+    "results": [
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/holidays",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/holidays/",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/holidays?origin=HAN&adults=4",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/holidays/phuquoc?origin=HAN",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/flights",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/transfers/new",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/account",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/holiday-orders",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "127.0.0.1:5173",
+        "path": "/destinations",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/holidays",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/holidays/",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/holidays?origin=HAN&adults=4",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/holidays/phuquoc?origin=HAN",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/flights",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/transfers/new",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/account",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/holiday-orders",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "localhost:5173",
+        "path": "/destinations",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/holidays",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/holidays/",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/holidays?origin=HAN&adults=4",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/holidays/phuquoc?origin=HAN",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/flights",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/transfers/new",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/account",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/holiday-orders",
+        "status": 200
+      },
+      {
+        "check": "SPA reload returns index without redirect",
+        "host": "example.test:9000",
+        "path": "/destinations",
+        "status": 200
+      },
+      {
+        "check": "Static asset remains available",
+        "path": "/holidays/phuquoc.jpg",
+        "status": 200
+      },
+      {
+        "check": "Static asset remains available",
+        "path": "/holidays/hanoi.svg",
+        "status": 200
+      },
+      {
+        "check": "Static asset remains available",
+        "path": "/favicon.svg",
+        "status": 200
+      },
+      {
+        "check": "Missing JavaScript asset returns 404, not SPA HTML",
+        "status": 404
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "AirplaneScene-CpqSCzmZ.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "AirplaneScene-Cyd_5NRg.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "RouteGlobe-BQ5C61BM.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "RouteGlobe-CMNhnU3f.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "index-7WHr8I8r.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "index-B4XAlv1F.css",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "index-CKqmhlqT.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "main-DuJJ6I2P.js",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "main-tT3rhDix.css",
+        "status": 200
+      },
+      {
+        "check": "Hashed bundle served with correct bytes and immutable cache",
+        "asset": "three.module-D88iI2_E.js",
+        "status": 200
+      },
+      {
+        "check": "API proxy preserves path and query",
+        "status": 200
+      },
+      {
+        "check": "Necessary Nginx redirect is relative and preserves browser origin",
+        "status": 301,
+        "location": "/api/"
+      }
+    ]
+  },
+  "unitTests": {
+    "passed": 28,
+    "failed": 0
+  },
+  "build": "Vite production passed",
+  "scope": "API mẫu, không truy cập database hoặc Docker trên máy người dùng"
+}

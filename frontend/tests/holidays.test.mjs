@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {PACKAGES,quote,validateConfig,addDays,today,configFrom} from '../src/shared/data/holidays.js';
+let weekday=addDays(today(),14);while(new Date(weekday+'T12:00:00').getDay()!==1)weekday=addDays(weekday,1);
+const base={origin:'HAN',date:weekday,adults:2,rooms:1,room:'standard',transfer:false};
+test('package total applies discount once per booking, not per person',()=>{const q=quote(PACKAGES[0],base);assert.equal(q.flights,4000000);assert.equal(q.stay,3380000);assert.equal(q.discount,400000);assert.equal(q.total,6980000);assert.equal(q.perPerson,3490000);assert.equal(q.returnDate,addDays(weekday,2));});
+test('room upgrade uses room-nights; transfer scales with vehicle capacity',()=>{const q=quote(PACKAGES[0],{...base,adults:4,rooms:2,room:'premium',transfer:true});assert.equal(q.stay,(1690000+450000)*2*2);assert.equal(q.transfer,700000);assert.equal(q.total,16860000);});
+test('Friday surcharge scales by passenger and origin price updates',()=>{const friday=addDays(weekday,4);assert.equal(quote(PACKAGES[0],{...base,date:friday}).total-quote(PACKAGES[0],base).total,500000);assert.equal(quote(PACKAGES[0],{...base,origin:'SGN'}).total,6380000);});
+test('invalid occupancy and dates cannot produce a quote',()=>{for(const change of [{adults:5,rooms:1},{adults:1,rooms:2},{rooms:0},{date:'2026-02-31'},{date:addDays(today(),181)},{origin:'XXX'},{room:'invalid'}]){assert.ok(validateConfig({...base,...change}));assert.throws(()=>quote(PACKAGES[0],{...base,...change}));}});
+test('corrupted deep-link parameters get bounded values',()=>{const c=configFrom(new URLSearchParams('adults=100&rooms=-1&date=no&origin=invalid&room=no'));assert.equal(c.adults,2);assert.equal(c.rooms,1);assert.equal(c.origin,'HAN');assert.equal(c.room,'standard');assert.equal(validateConfig(c),'');});

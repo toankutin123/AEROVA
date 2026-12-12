@@ -1,0 +1,235 @@
+/* AEROVA: chuyển động điện ảnh cho các trang nghiệp vụ, giữ nguyên trang chủ. */
+.cinema-motion-toggle {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid #bad2dd; border-radius: 99px;
+  padding: 8px 11px; background: #ffffffb8; color: #286276; font: inherit; font-size: 10px; cursor: pointer; white-space: nowrap;
+}
+.cinema-motion-toggle[aria-pressed="true"] { background: #e9f5f3; border-color: #a6cec7; }
+.cinema-motion-toggle:disabled { color: #617e8d; cursor: default; }
+.cinema-motion-toggle:focus-visible { outline: 3px solid #238c99; outline-offset: 3px; }
+.cinema-hero-light { position: absolute; inset: -80% -30%; z-index: -1; pointer-events: none; background: linear-gradient(105deg, transparent 40%, #beeee519 48%, #fff5dd22 50%, transparent 60%); opacity: .6; }
+html[data-cinema="on"] .cinema-hero-light { animation: cinema-light 16s ease-in-out infinite; }
+@keyframes cinema-light { 0%,100% { transform: translateX(-25%) rotate(-4deg); } 50% { transform: translateX(25%) rotate(4deg); } }
+
+/* 1. Địa cầu WebGL và đường bay thực theo mã sân bay; vòng sáng tạo chiều sâu. */
+.flight-experience .flight-hero { min-height: 540px; height: 540px; background: #092839; }
+.flight-experience .flight-hero-image { opacity: .52 !important; }
+.flight-experience .flight-hero-shade { background: linear-gradient(90deg, #09283ded, #09283dab 55%, #09283d85), linear-gradient(0deg, #072d40dd, transparent); }
+.flight-experience .flight-hero-copy { width: 54%; position: relative; z-index: 2; }
+.flight-experience .flight-hero h1 { font-size: clamp(40px, 4.4vw, 66px); }
+.flight-experience .flight-hero-location { position: absolute; bottom: 68px; right: 0; z-index: 2; padding: 13px 18px; min-width: 290px; background: #11384b80; }
+.flight-experience .studio-flight-code { opacity: .3; top: 4%; font-size: 220px; }
+.cinema-globe { position: absolute; right: 2%; top: -6%; width: 49%; height: 100%; z-index: 1; pointer-events: none; isolation: isolate; }
+.cinema-globe::before { content: ""; position: absolute; inset: 12%; border-radius: 50%; background: radial-gradient(circle, #48b6c31a, #57c8c30a 45%, transparent 70%); filter: blur(24px); }
+.cinema-globe-canvas { position: absolute; inset: 0; }
+.cinema-globe-canvas canvas { display: block; width: 100%; height: 100%; }
+.cinema-globe-fallback { position: absolute; inset: 7%; width: 86%; height: 86%; }
+.cinema-globe.is-fallback canvas { display: none; }
+.cinema-orbit { position: absolute; inset: 10% 14%; border: 1px solid #83d3d329; border-radius: 50%; transform: rotate(-22deg) scaleY(.85); }
+.cinema-orbit-two { inset: 16% 9%; transform: rotate(24deg) scaleY(.85); border-style: dashed; opacity: .6; }
+html[data-cinema="on"] .cinema-orbit-one { animation: cinema-orbit 26s linear infinite; }
+@keyframes cinema-orbit { from { rotate: 0deg; } to { rotate: 360deg; } }
+.cinema-globe-caption { position: absolute; top: 21px; left: 50%; translate: -50% 0; font-size: 7px; color: #c5e9e4; letter-spacing: .22em; white-space: nowrap; }
+.cinema-globe-placeholder { position: absolute; right: 12%; top: 15%; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #28767e66, #0b344bb3 70%); box-shadow: 0 0 60px #3aa8b521; }
+.flight-experience-compact .flight-hero { height: 240px; min-height: 240px; }
+.flight-experience-compact .cinema-globe { top: -45%; height: 190%; opacity: .6; }
+.flight-experience-compact .cinema-globe-caption { display: none; }
+.flight-experience .flight-progress { position: relative; overflow: hidden; padding-bottom: 24px; }
+.cinema-step-plane { position: absolute; bottom: 3px; left: calc(27px + var(--step) * 145px); color: #168291; transition: left .65s cubic-bezier(.22,1,.36,1); }
+.cinema-step-plane svg { width: 15px; height: 15px; }
+.cinema-route { display: grid; grid-template-columns: minmax(0,1fr) 1fr minmax(0,1fr); align-items: center; gap: 18px; padding: 22px; border: 1px solid #d1e4e8; background: linear-gradient(110deg, #eef8f7, #f7fbfd); border-radius: 17px; margin: 22px 0; }
+.cinema-route > div:first-child, .cinema-route > div:last-child { display: grid; gap: 6px; }
+.cinema-route > div:last-child { text-align: right; }
+.cinema-route small { font-size: 8px; letter-spacing: .15em; color: #5a7c8d; }
+.cinema-route strong { font-size: 37px; letter-spacing: -.05em; color: #0b5161; line-height: 1; }
+.cinema-route > div > span { font-size: 11px; color: #466b7b; }
+.cinema-route-track { position: relative; border-top: 1px dashed #89b9bd; height: 1px; }
+.cinema-route-track > i { position: absolute; width: 7px; height: 7px; top: -4px; background: #258f92; border-radius: 50%; box-shadow: 0 0 0 5px #258f9210; }
+.cinema-route-track > i:last-child { right: 0; }
+.cinema-route-track > span { position: absolute; top: -15px; left: 42%; background: #eff8f9; padding: 4px; color: #0b7984; }
+html[data-cinema="on"] .cinema-route-track > span { animation: cinema-route-plane 6s ease-in-out infinite; }
+@keyframes cinema-route-plane { 0%,100% { left: 20%; opacity: .5; } 50% { left: 65%; opacity: 1; } }
+.cinema-route.is-compact { padding: 0; border: 0; background: transparent; gap: 12px; margin: 20px 0; }
+.cinema-route.is-compact small { display: none; }
+.cinema-route.is-compact strong { font-size: 31px; }
+.cinema-number { font-variant-numeric: tabular-nums; }
+.cinema-number .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 2. Holidays: ánh sáng trên phong cảnh và chuyển thẻ thành trang điểm đến. */
+.cinema-holiday-light { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 85% 8%, #ffe1b066, transparent 50%); mix-blend-mode: screen; z-index: 0; }
+.cinema-holiday-clouds { position: absolute; inset: 0; pointer-events: none; opacity: .27; background: radial-gradient(ellipse at 85% 10%, #fff 0%, transparent 36%), radial-gradient(ellipse at 5% 90%, #fff9, transparent 28%); filter: blur(30px); }
+html[data-cinema="on"] .cinema-holiday-light { animation: cinema-sun 14s ease-in-out infinite alternate; }
+html[data-cinema="on"] .cinema-holiday-clouds { animation: cinema-clouds 28s ease-in-out infinite alternate; }
+@keyframes cinema-sun { from { opacity: .4; transform: translateX(-5%); } to { opacity: .85; transform: translateX(5%); } }
+@keyframes cinema-clouds { from { transform: translateX(-8%) scale(1); } to { transform: translateX(8%) scale(1.12); } }
+html[data-cinema="on"] .holidays-page .holiday-hero > img { animation: cinema-landscape 26s ease-in-out infinite alternate; }
+@keyframes cinema-landscape { from { transform: scale(1.045) translateX(-.8%); } to { transform: scale(1.11) translateX(.8%); } }
+.holidays-page .holiday-hero-content, .holidays-page .holiday-hero-caption { z-index: 1; }
+.holidays-page .holiday-card-image { overflow: hidden; perspective: 900px; }
+html[data-cinema="on"] .holidays-page .holiday-card-image img { transform: scale(1.065) rotateX(var(--cinema-y,0deg)) rotateY(var(--cinema-x,0deg)); transition: transform .7s cubic-bezier(.22,1,.36,1); }
+.holidays-page .holiday-card-image::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(110deg, transparent 20%, #fff4 48%, transparent 70%); transform: translateX(-130%); transition: transform .9s cubic-bezier(.22,1,.36,1); }
+html[data-cinema="on"] .holidays-page .holiday-card:hover .holiday-card-image::after { transform: translateX(130%); }
+.cinema-destination-transition { position: fixed; z-index: 120; overflow: hidden; pointer-events: none; background: #0b2c40; box-shadow: 0 20px 80px #071e3a66; }
+.cinema-destination-transition > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cinema-destination-transition::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #0c2b46cb, transparent 70%); }
+.cinema-transition-caption { position: absolute; z-index: 1; bottom: 14%; left: 8%; display: grid; gap: 18px; color: #fff; }
+.cinema-transition-caption small { font-size: 10px; letter-spacing: .22em; }
+.cinema-transition-caption strong { font-family: var(--font-display); font-size: clamp(45px, 7vw, 100px); font-weight: 400; }
+.cinema-transition-caption > span { font-size: 14px; color: #d3e8eb; }
+.holiday-detail .holiday-detail-photo { perspective: 1000px; overflow: hidden; }
+html[data-cinema="on"] .holiday-detail-photo > img { animation: cinema-gallery .9s cubic-bezier(.22,1,.36,1) both; }
+@keyframes cinema-gallery { from { opacity: .3; transform: scale(1.09); } to { opacity: 1; transform: scale(1); } }
+.holiday-itinerary { position: relative; }
+.holiday-itinerary li { position: relative; }
+.holiday-itinerary li > span { position: relative; z-index: 1; box-shadow: 0 0 0 7px #fff; }
+.holiday-itinerary li:not(:last-child)::after { content: ""; position: absolute; width: 1px; top: 45px; bottom: -22px; left: 22px; background: linear-gradient(#3b999d, #b7d6d9); }
+.holiday-gallery button { transition: transform .3s, box-shadow .3s; }
+.holiday-gallery button[aria-pressed="true"] { box-shadow: 0 0 0 3px #21949d30; }
+
+/* 3. Khoang máy bay: mở góc nhìn, hiện từng hàng và phản hồi chọn ghế. */
+.cinema-seat-cabin { perspective: 1300px; overflow: hidden; }
+.flight-experience .cinema-seat-map {
+  position: relative; background: linear-gradient(90deg, #e3eef2, #f8fbfc 15%, #fff 50%, #f8fbfc 85%, #e3eef2);
+  border: 2px solid #d0e0e7; border-radius: 110px 110px 35px 35px; padding: 78px 23px 36px; max-width: 390px; margin-top: 28px;
+  box-shadow: inset 12px 0 20px #15445b07, inset -12px 0 20px #15445b07, 0 16px 30px -20px #133f5c55;
+}
+.cinema-seat-map::before { content: ""; position: absolute; top: 22px; left: 50%; transform: translateX(-50%); width: 84px; height: 24px; background: linear-gradient(90deg, #355e6e 47%, #fff 47%, #fff 53%, #355e6e 53%); border-radius: 22px 22px 7px 7px; border: 4px solid #d5e4e9; box-shadow: inset 0 4px #ffffff22; }
+html[data-cinema="on"] .cinema-seat-map { animation: cinema-cabin .85s cubic-bezier(.22,1,.36,1) both; transform-origin: center 80%; }
+@keyframes cinema-cabin { from { opacity: 0; transform: rotateX(14deg) translateY(22px) scale(.96); } to { opacity: 1; transform: none; } }
+html[data-cinema="on"] .cinema-seat-map .v2-seat-row { animation: cinema-seat-row .4s both; animation-delay: var(--row-delay); }
+@keyframes cinema-seat-row { from { opacity: 0; translate: 0 8px; } to { opacity: 1; translate: 0 0; } }
+.flight-experience .cinema-seat-map .v2-seat-row button { height: 39px; border-radius: 9px 9px 6px 6px; font-size: 10px; }
+html[data-cinema="on"] .cinema-seat-map .v2-seat-row button.chosen { animation: cinema-seat-selected .4s cubic-bezier(.22,1,.36,1); }
+@keyframes cinema-seat-selected { 40% { transform: translateY(-5px) scale(1.07); box-shadow: 0 4px 0 #0c5863, 0 0 0 5px #2fb7aa22; } }
+
+/* 4. Vé điện tử: mở phong bì và hiện xác nhận sau khi server xác nhận thành công. */
+.cinema-boarding { position: relative; perspective: 1400px; margin: 24px 0; }
+.cinema-boarding-ticket { position: relative; z-index: 1; }
+.cinema-issued-banner { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 25px; border: 1px solid #1a6575; border-radius: 19px 19px 0 0; background: linear-gradient(110deg,#12384e,#146a71); color: #f2ffff; font-size: 10px; letter-spacing: .13em; }
+.cinema-issued-banner > span:first-child { display: flex; align-items: center; gap: 9px; }
+.cinema-confirmation-stamp { border: 1px solid #b1e0cb; border-radius: 5px; padding: 8px 12px; color: #d4f8de; rotate: -3deg; font-size: 10px; letter-spacing: .07em; }
+.cinema-boarding.is-confirmed .v2-ticket { border-top: 0; border-radius: 0 0 22px 22px; margin-top: 0; position: relative; }
+.cinema-boarding.is-confirmed .v2-ticket-head { border-bottom: 1px dashed #c0d8e0; padding-bottom: 20px; }
+.cinema-boarding.is-confirmed .v2-ticket-number { background: #e6f5f0; border: 1px solid #c0ded4; padding: 5px 10px; border-radius: 6px; color: #0f5964; letter-spacing: .04em; }
+.cinema-envelope { position: absolute; top: 50px; left: 5%; right: 5%; height: 280px; background: linear-gradient(135deg,#e4d8c5,#f7edda); border: 1px solid #dccbb1; border-radius: 15px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; color: #264c5b; box-shadow: 0 20px 40px #12344926; overflow: visible; pointer-events: none; }
+.cinema-envelope > span { display: flex; align-items: center; gap: 14px; letter-spacing: .3em; font-size: 22px; font-weight: 750; }
+.cinema-envelope > small { font-size: 8px; letter-spacing: .17em; }
+.cinema-envelope-flap { position: absolute; inset: 0 0 auto; height: 140px; background: #e3d2b5; clip-path: polygon(0 0,100% 0,50% 100%); transform-origin: top; }
+.is-revealing .cinema-envelope { animation: cinema-envelope 1.6s ease both; }
+.is-revealing .cinema-envelope-flap { animation: cinema-flap .9s ease both; }
+.is-revealing .cinema-confirmation-stamp { animation: cinema-stamp .45s 1s both; }
+@keyframes cinema-envelope { 0%,45% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(120px) scale(.95); visibility: hidden; } }
+@keyframes cinema-flap { to { transform: rotateX(180deg); } }
+@keyframes cinema-stamp { from { opacity: 0; transform: scale(1.45) rotate(-10deg); } 70% { opacity: 1; transform: scale(.95) rotate(-3deg); } to { opacity: 1; transform: scale(1) rotate(-3deg); } }
+
+/* 5. Bảng khởi hành cá nhân và tiến trình xe theo dữ liệu đã xác nhận. */
+.cinema-departure-meta { display: grid; gap: 8px; margin: 3px 0; }
+.cinema-departure-meta > small { font-size: 8px; letter-spacing: .16em; color: #537987; }
+.cinema-departure-board { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
+.cinema-board-cell { width: 21px; height: 30px; border-radius: 3px; background: linear-gradient(#123446 49%,#436173 50%,#173d4e 51%); color: #ddf0eb; display: grid; place-items: center; perspective: 200px; box-shadow: 0 2px 0 #082439; }
+.cinema-board-cell > span { display: block; font-size: 14px; font-weight: 650; font-family: ui-monospace, monospace; }
+.cinema-board-cell.is-space { width: 8px; background: none; box-shadow: none; }
+html[data-cinema="on"] .studio-upcoming-photo img { animation: cinema-landscape 20s ease-in-out infinite alternate; }
+.cinema-transfer-progress { padding: 20px 17px 13px; background: linear-gradient(115deg,#edf7f5,#f4f8fb); border: 1px solid #cce2e6; border-radius: 15px; margin: 18px 0; }
+.cinema-road { height: 4px; background: #c8dce3; border-radius: 3px; margin: 10px 15px 20px; position: relative; }
+.cinema-road-progress { height: 4px; background: #13878c; border-radius: 3px; transition: width .9s cubic-bezier(.22,1,.36,1); }
+.cinema-road-car { position: absolute; top: -20px; translate: -50% 0; background: #fff; border: 1px solid #a5ccd0; border-radius: 9px; padding: 6px; color: #0d7080; box-shadow: 0 4px 8px #163d4e13; transition: left .9s cubic-bezier(.22,1,.36,1); }
+.cinema-transfer-progress ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 5px; }
+.cinema-transfer-progress li { display: grid; justify-items: center; text-align: center; gap: 7px; color: #597787; font-size: 8px; line-height: 1.4; }
+.cinema-transfer-progress li > i { display: grid; place-items: center; font-style: normal; font-size: 8px; width: 20px; height: 20px; border-radius: 50%; background: #e0ebef; }
+.cinema-transfer-progress li.completed > i { background: #cde8df; color: #1b756e; }
+.cinema-transfer-progress li.current { color: #086875; font-weight: 700; }
+.cinema-transfer-progress li.current > i { background: #147c85; color: #fff; box-shadow: 0 0 0 4px #16818b16; }
+.cinema-transfer-progress > small { display: block; color: #597787; margin-top: 13px; font-size: 9px; text-align: center; }
+html[data-cinema="on"] .driver-public { animation: cinema-driver .65s cubic-bezier(.22,1,.36,1) both; }
+@keyframes cinema-driver { from { opacity: 0; translate: 14px 0; } to { opacity: 1; translate: 0 0; } }
+
+/* 6. Trung tâm điều hành: đường bay, biểu đồ vẽ nét và số liệu chuyển mềm. */
+.portal-layout .cinema-admin-hero { position: relative; isolation: isolate; overflow: hidden; min-height: 295px; align-items: flex-start; padding: 32px; background: radial-gradient(ellipse at 85% 20%,#235e69,#103245 65%); color: #fff; }
+.portal-layout .cinema-admin-hero > div:first-child { position: relative; z-index: 2; max-width: 54%; }
+.portal-layout .cinema-admin-hero h2 { font-size: clamp(27px,2.7vw,38px); }
+.portal-layout .cinema-admin-hero .portal-eyebrow { color: #abdcd8; }
+.portal-layout .cinema-admin-hero > .portal-chip { position: absolute; bottom: 26px; left: 32px; z-index: 2; color: #d6f6ef; border-color: #8bcac744; background: #ffffff0b; }
+.cinema-admin-hero .cinema-globe { width: 48%; height: 105%; right: -2%; top: -5%; }
+.cinema-admin-hero .cinema-globe-caption { top: 16px; font-size: 6px; }
+.cinema-admin-route-buttons { position: absolute; z-index: 2; bottom: 24px; right: 20px; display: flex; gap: 7px; max-width: 55%; flex-wrap: wrap; justify-content: flex-end; }
+.cinema-admin-route-buttons button { display: grid; gap: 4px; color: #e3faf5; background: #153f50b5; backdrop-filter: blur(12px); border: 1px solid #80c6ca44; border-radius: 10px; font-size: 10px; padding: 8px 10px; }
+.cinema-admin-route-buttons button > span { font-size: 8px; color: #b5d9da; }
+.cinema-admin-route-buttons button[aria-pressed="true"] { border-color: #b4e3ce; background: #216a70b5; }
+.cinema-route-focused { padding: 13px; border-radius: 12px; background: #eaf6f3; box-shadow: 0 0 0 2px #a0d7cf; }
+html[data-cinema="on"] .cinema-chart-line { stroke-dasharray: 1; animation: cinema-chart 1.35s cubic-bezier(.22,1,.36,1) both; }
+@keyframes cinema-chart { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+html[data-cinema="on"] .commerce-bar > i { transform-origin: left; animation: cinema-bar 1s cubic-bezier(.22,1,.36,1) both; transition: width .65s; }
+@keyframes cinema-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* 7. Đăng nhập, hồ sơ, trợ lý: chuyển động ở khung ngoài để nhập liệu không bị rung. */
+html[data-cinema="on"] .auth-layout .auth-card { animation: cinema-auth .8s cubic-bezier(.22,1,.36,1) both; transform-origin: 70% 50%; }
+@keyframes cinema-auth { from { opacity: 0; transform: perspective(1200px) translateX(30px) rotateY(-7deg); } to { opacity: 1; transform: none; } }
+.auth-layout .auth-input-wrap { position: relative; transition: border-color .25s, box-shadow .25s; }
+.auth-layout .auth-input-wrap:focus-within > svg { color: #087b87; }
+html[data-cinema="on"] .portal-success { animation: cinema-success .5s cubic-bezier(.22,1,.36,1); }
+@keyframes cinema-success { from { opacity: .4; transform: translateY(-8px); box-shadow: 0 0 0 5px #4fb99022; } to { opacity: 1; transform: none; box-shadow: none; } }
+html[data-cinema="on"] .app-shell:not(.home-shell) .floating-ai-panel:not([hidden]) { animation: cinema-ai .45s cubic-bezier(.22,1,.36,1); transform-origin: bottom right; }
+@keyframes cinema-ai { from { opacity: 0; transform: translateY(18px) scale(.94); } to { opacity: 1; transform: none; } }
+
+/* 8. Responsive: cảnh 3D gọn hơn, chữ và các điều khiển vẫn dễ đọc. */
+@media(max-width:1100px) {
+  .cinema-step-plane { left: calc(25px + var(--step) * 118px); }
+  .flight-experience .flight-hero-copy { width: 57%; }
+  .flight-experience .flight-hero-location { min-width: 250px; }
+  .portal-layout .cinema-admin-hero { min-height: 270px; }
+}
+@media(max-width:720px) {
+  .cinema-motion-toggle { padding: 8px; width: 32px; height: 32px; justify-content: center; flex: none; }
+  .cinema-motion-toggle > span { display: none; }
+  .portal-layout .portal-top-actions { gap: 8px; }
+  .flight-experience .flight-account { gap: 10px; }
+  .flight-search .portal-form-grid { grid-template-columns: minmax(0, 1fr); }
+  .flight-experience .flight-hero { height: 655px; min-height: 655px; }
+  .flight-experience .flight-hero-inner { padding-top: 35px; }
+  .flight-experience .flight-hero-copy { width: 100%; }
+  .flight-experience .flight-hero h1 { font-size: clamp(33px,8.5vw,44px); }
+  .flight-experience .flight-hero-description { max-width: 95%; }
+  .flight-experience .flight-hero-location { display: none; }
+  .flight-experience .studio-flight-code { font-size: 140px; top: 53%; }
+  .flight-hero .cinema-globe { top: auto; bottom: 10px; right: 0; height: 330px; width: 100%; }
+  .flight-hero .cinema-globe-caption { top: 12px; font-size: 6px; }
+  .flight-experience-compact .flight-hero { height: 240px; min-height: 240px; }
+  .flight-experience-compact .flight-hero .cinema-globe { display: none; }
+  .cinema-step-plane { left: calc(35px + var(--step) * 24%); }
+  .cinema-route { padding: 18px 14px; gap: 9px; }
+  .cinema-route strong { font-size: 30px; }
+  .cinema-route > div > span { font-size: 10px; }
+  .cinema-transition-caption { left: 7%; bottom: 15%; }
+  .cinema-transition-caption small { font-size: 8px; }
+  .cinema-transition-caption > span { font-size: 12px; }
+  .flight-experience .cinema-seat-map { padding: 72px 15px 30px; }
+  .cinema-issued-banner { padding: 14px 17px; font-size: 8px; }
+  .cinema-confirmation-stamp { font-size: 8px; padding: 7px 8px; }
+  .cinema-boarding.is-confirmed .v2-ticket-number { display: inline-block; margin-top: 7px; max-width: 100%; overflow-wrap: anywhere; }
+  .cinema-board-cell { width: 18px; height: 27px; }
+  .cinema-board-cell > span { font-size: 12px; }
+  .cinema-transfer-progress { padding-inline: 10px; }
+  .cinema-transfer-progress ol { gap: 2px; }
+  .cinema-transfer-progress li { font-size: 7px; }
+  .portal-layout .cinema-admin-hero { padding: 24px; min-height: 390px; }
+  .portal-layout .cinema-admin-hero > div:first-child { max-width: 100%; }
+  .portal-layout .cinema-admin-hero > .portal-chip { top: 15px; right: 15px; left: auto; bottom: auto; font-size: 7px; }
+  .portal-layout .cinema-admin-hero .portal-eyebrow { margin-top: 25px; }
+  .cinema-admin-hero .cinema-globe { height: 250px; width: 100%; top: 145px; right: 0; opacity: .8; }
+  .cinema-admin-hero .cinema-globe-caption { display: none; }
+  .cinema-admin-route-buttons { max-width: 100%; left: 18px; right: 18px; bottom: 18px; justify-content: center; }
+}
+/* Tắt chuyển động bổ sung bằng điều khiển hoặc cài đặt hệ điều hành. */
+html[data-cinema="off"] :is(.cinema-hero-light,.cinema-holiday-light,.cinema-holiday-clouds,.cinema-orbit,.cinema-route-track>span,.cinema-envelope,.cinema-envelope-flap,.cinema-confirmation-stamp,.cinema-seat-map,.cinema-seat-map .v2-seat-row,.cinema-seat-map button,.driver-public,.cinema-chart-line,.commerce-bar>i,.holiday-detail-photo>img,.auth-layout .auth-card,.portal-success,.floating-ai-panel,.studio-upcoming-photo img,.holidays-page .holiday-hero>img) { animation: none !important; }
+html[data-cinema="off"] :is(.cinema-step-plane,.cinema-road-progress,.cinema-road-car) { transition: none; }
+html[data-cinema="off"] .holiday-card-image img { transform: none; }
+html[data-cinema="off"] .holiday-card-image::after { display: none; }
+@media(prefers-reduced-motion:reduce) {
+  [class*="cinema-"], [class*="cinema-"] *, .holidays-page .holiday-hero > img, .studio-upcoming-photo img { animation: none !important; transition: none !important; }
+}
+@media print {
+  .cinema-envelope,.cinema-issued-banner,.cinema-motion-toggle,.cinema-globe,.cinema-destination-transition { display: none !important; }
+  .cinema-boarding,.cinema-boarding-ticket { transform: none !important; opacity: 1 !important; perspective: none; }
+}
+
+.cinema-boarding.is-confirmed .portal-panel { border-top-left-radius: 0; border-top-right-radius: 0; margin-top: 0; }

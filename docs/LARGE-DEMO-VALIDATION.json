@@ -1,0 +1,364 @@
+{
+  "date": "2026-10-07",
+  "dataset": "aerova-vietnam-large-v1",
+  "counts": {
+    "app_users": 418,
+    "holiday_packages": 42,
+    "flights": 88480,
+    "booking_orders": 3375,
+    "booking_passengers": 6635,
+    "flight_bookings": 4244,
+    "passenger_seats": 7635,
+    "payments": 5702,
+    "flight_tickets": 8004,
+    "flight_reviews": 3050,
+    "booking_events": 6750,
+    "payment_refunds": 272,
+    "flight_seats": 7635,
+    "holiday_orders": 1515,
+    "holiday_payments": 1515,
+    "holiday_order_events": 1512,
+    "holiday_reviews": 1025,
+    "driver_profiles": 18,
+    "transfer_requests": 1602,
+    "driver_activity": 3164,
+    "trip_reviews": 1558
+  },
+  "backend": {
+    "tests": 143,
+    "failures": 0,
+    "errors": 0,
+    "build": "passed",
+    "newFullDatasetIntegrationTests": 3,
+    "checks": [
+      "default disabled leaves existing data alone",
+      "unknown table rejected before insertion",
+      "full import, idempotency, encrypted driver documents, password login, ticket issuance, new airport booking/payment, holiday review, regional driver acceptance, masked citizen ID, quality tiers and admin AI"
+    ]
+  },
+  "frontend": {
+    "tests": 33,
+    "failures": 0,
+    "build": "passed",
+    "newDatasetTests": 5,
+    "browser": {
+      "mode": "Built frontend + real Spring Boot, H2 full optional seed; OpenRouter disabled",
+      "checks": [
+        {
+          "name": "New customer account logs in against seeded Spring Boot",
+          "result": "passed"
+        },
+        {
+          "name": "42 packages expose photographs, reviews and traveler totals",
+          "result": "passed"
+        },
+        {
+          "name": "Unaccented search finds Hanoi packages",
+          "result": "passed"
+        },
+        {
+          "name": "Real Hanoi landmark and author/license display on detail",
+          "result": "passed"
+        },
+        {
+          "name": "Sapa itinerary explains road leg from Hanoi airport",
+          "result": "passed"
+        },
+        {
+          "name": "Date and route search returns four time slots for Cam Ranh",
+          "result": "passed"
+        },
+        {
+          "name": "Booking interface supports all 14 airport labels",
+          "result": "passed"
+        },
+        {
+          "name": "All eleven new local landmark images serve as real JPEG files",
+          "result": "passed"
+        },
+        {
+          "name": "New destination page fits mobile width",
+          "result": "passed"
+        },
+        {
+          "name": "Admin AI identifies five poorly reviewed new drivers in September",
+          "result": "passed"
+        },
+        {
+          "name": "Greeting after data report stays conversational",
+          "result": "passed"
+        }
+      ]
+    }
+  },
+  "postgresql": {
+    "engine": "PostgreSQL (PGlite WASM)",
+    "checks": [
+      {
+        "name": "88480 flights",
+        "result": "passed",
+        "value": 88480
+      },
+      {
+        "name": "all time ranges valid",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "orders sum their legs",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "confirmed booking has exact passenger seat count",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "occupied seats belong to passenger orders",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "remaining seats accurate",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "flight reviews eligible paid completed owner",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "holiday reviews eligible finished paid owner",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "holiday receipts equal snapshots",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "trip reviews completed owner driver",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "driver only own region",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "fares equal km formula",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "payment after registration",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "holiday payment after registration",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "refund within original amount",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "reviews no future date",
+        "result": "passed",
+        "value": 0
+      },
+      {
+        "name": "sequence after explicit ids",
+        "result": "passed"
+      }
+    ],
+    "counts": {
+      "app_users": 418,
+      "holiday_packages": 42,
+      "driver_profiles": 18,
+      "flights": 88480,
+      "booking_orders": 3375,
+      "flight_bookings": 4244,
+      "booking_passengers": 6635,
+      "flight_seats": 7635,
+      "passenger_seats": 7635,
+      "flight_tickets": 8004,
+      "transfer_requests": 1602,
+      "payments": 5702,
+      "payment_refunds": 272,
+      "booking_events": 6750,
+      "flight_reviews": 3050,
+      "holiday_orders": 1515,
+      "holiday_payments": 1515,
+      "holiday_order_events": 1512,
+      "holiday_reviews": 1025,
+      "trip_reviews": 1558,
+      "driver_activity": 3164
+    },
+    "driverRatings": [
+      {
+        "email": "driver.dad.high@aerova.demo",
+        "reviews": 102,
+        "average": "4.81"
+      },
+      {
+        "email": "driver.dad.low@aerova.demo",
+        "reviews": 106,
+        "average": "1.87"
+      },
+      {
+        "email": "driver.dad.medium@aerova.demo",
+        "reviews": 103,
+        "average": "3.31"
+      },
+      {
+        "email": "driver.dli.high@aerova.demo",
+        "reviews": 102,
+        "average": "4.81"
+      },
+      {
+        "email": "driver.dli.low@aerova.demo",
+        "reviews": 107,
+        "average": "1.86"
+      },
+      {
+        "email": "driver.dli.medium@aerova.demo",
+        "reviews": 101,
+        "average": "3.31"
+      },
+      {
+        "email": "driver.han.high@aerova.demo",
+        "reviews": 103,
+        "average": "4.82"
+      },
+      {
+        "email": "driver.han.low@aerova.demo",
+        "reviews": 105,
+        "average": "1.89"
+      },
+      {
+        "email": "driver.han.medium@aerova.demo",
+        "reviews": 103,
+        "average": "3.31"
+      },
+      {
+        "email": "driver.han.new@aerova.demo",
+        "reviews": 2,
+        "average": "3.50"
+      },
+      {
+        "email": "driver.han.pending.17@aerova.demo",
+        "reviews": 0,
+        "average": null
+      },
+      {
+        "email": "driver.han.pending.18@aerova.demo",
+        "reviews": 0,
+        "average": null
+      },
+      {
+        "email": "driver.pqc.high@aerova.demo",
+        "reviews": 104,
+        "average": "4.82"
+      },
+      {
+        "email": "driver.pqc.low@aerova.demo",
+        "reviews": 106,
+        "average": "1.87"
+      },
+      {
+        "email": "driver.pqc.medium@aerova.demo",
+        "reviews": 103,
+        "average": "3.31"
+      },
+      {
+        "email": "driver.sgn.high@aerova.demo",
+        "reviews": 103,
+        "average": "4.82"
+      },
+      {
+        "email": "driver.sgn.low@aerova.demo",
+        "reviews": 105,
+        "average": "1.88"
+      },
+      {
+        "email": "driver.sgn.medium@aerova.demo",
+        "reviews": 103,
+        "average": "3.31"
+      }
+    ]
+  },
+  "limits": [
+    "PostgreSQL SQL validated on real PostgreSQL WASM engine (PGlite); Windows Docker Desktop/user volume not started here",
+    "Java importer and browser-to-Spring Boot workflows verified against temporary H2 database",
+    "OpenRouter disabled in verification; no user API key used",
+    "Synthetic schedules/prices/payments/reviews and fictional drivers; actual landmark photographs",
+    "One optional seed marker prevents duplicates; existing records retained apart from upgrading exactly matching legacy destination SVG paths"
+  ],
+  "followUpVerification": {
+    "date": "2026-10-07",
+    "backendTargetedTests": 9,
+    "backendFailures": 0,
+    "backendBuild": "passed",
+    "frontendTests": 33,
+    "frontendBuild": "passed",
+    "comboChecks": [
+      "failed outcome creates no receipt or revenue",
+      "successful retry adds exactly the order amount",
+      "payment retry returns same receipt and does not double revenue",
+      "future or refunded combo cannot be reviewed",
+      "cancel before departure refunds full amount",
+      "repeat cancellation does not double refund",
+      "net revenue returns to the prior value after refund"
+    ],
+    "launcher": {
+      "shellChecks": [
+        {
+          "case": "success",
+          "result": "passed",
+          "exit": 0
+        },
+        {
+          "case": "seed_failed",
+          "result": "passed",
+          "exit": 1
+        },
+        {
+          "case": "up_failed",
+          "result": "passed",
+          "exit": 1
+        },
+        {
+          "case": "wait_failed",
+          "result": "passed",
+          "exit": 1
+        },
+        {
+          "case": "daemon_off",
+          "result": "passed",
+          "exit": 1
+        },
+        {
+          "case": "no_container",
+          "result": "passed",
+          "exit": 1
+        },
+        {
+          "case": "env_created",
+          "result": "passed",
+          "exit": 0
+        }
+      ],
+      "windows": "Static batch review only; Windows/Docker Desktop not available in execution environment"
+    },
+    "appBehaviorChanged": false,
+    "datasetChanged": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "passed": [
+    "guest admin route redirects to login",
+    "admin login redirects to live dashboard",
+    "user management loads seeded accounts and filters",
+    "admin cannot change own access",
+    "user login and profile update persist",
+    "USER denied by both admin UI and API",
+    "each user sees only their own seeded plan",
+    "admin edits database-backed combo price",
+    "updated public price and server-calculated saved plan agree",
+    "hidden package disappears publicly; saved snapshot remains",
+    "new admin-created package works on public detail route",
+    "locking invalidates existing session and rejects login",
+    "unlock restores normal user login",
+    "admin/member responsive at 320,390,768px",
+    "change password ends session and new password works",
+    "remove saved plan and useful empty state",
+    "no uncaught JavaScript errors"
+  ],
+  "errors": []
+}

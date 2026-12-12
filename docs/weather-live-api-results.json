@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "method": "HTTPS request to actual Open-Meteo forecast endpoint; parsed by application weather parser",
+  "place": "Hà Nội, selected coordinates 21.03 / 105.85",
+  "response": {
+    "latitude": 21.05448,
+    "longitude": 105.807106,
+    "generationtime_ms": 0.13911724090576172,
+    "utc_offset_seconds": 25200,
+    "timezone": "Asia/Bangkok",
+    "timezone_abbreviation": "GMT+7",
+    "elevation": 24.0,
+    "current_units": {
+      "time": "unixtime",
+      "interval": "seconds",
+      "temperature_2m": "°C",
+      "is_day": "",
+      "weather_code": "wmo code",
+      "cloud_cover": "%"
+    },
+    "current": {
+      "time": 1789826400,
+      "interval": 900,
+      "temperature_2m": 27.1,
+      "is_day": 0,
+      "weather_code": 0,
+      "cloud_cover": 7
+    }
+  },
+  "limitations": "Device geolocation, BigDataCloud naming and browser external CORS were tested with fixtures, not a live device. Live browser fetch could not be verified in this environment."
+}

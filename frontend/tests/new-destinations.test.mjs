@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync,existsSync} from 'node:fs';
+import {filterHolidays} from '../src/shared/data/holidayFilters.js';import {quote,defaultDate} from '../src/shared/data/holidays.js';
+const rows=JSON.parse(readFileSync(new URL('../../backend/src/main/resources/demo/holidays-destinations.json',import.meta.url)));
+const c={origin:'HAN',date:defaultDate(),adults:2,rooms:1,room:'standard',transfer:false};
+test('12 distinct combos, six destinations and local illustrations',()=>{assert.equal(rows.length,12);assert.equal(new Set(rows.map(p=>p.id)).size,12);assert.equal(new Set(rows.map(p=>p.airport)).size,6);for(const p of rows){assert.ok(existsSync(new URL('../public'+p.image,import.meta.url)));assert.equal(p.itinerary.length,p.nights+1);assert.ok(quote(p,{...c,origin:p.airport==='HAN'?'SGN':'HAN'}).total>0);}});
+test('origin filtering, Hanoi search and same-airport rejection',()=>{assert.equal(filterHolidays(rows,c).length,10);assert.equal(filterHolidays(rows,c,{query:'ha noi'}).length,0);assert.equal(filterHolidays(rows,{...c,origin:'SGN'},{query:'ha noi'}).length,2);assert.throws(()=>quote(rows[0],c),/khởi hành/);assert.equal(filterHolidays(rows,c,{query:'hue',category:'Văn hóa'}).length,2);});

@@ -1,0 +1,26 @@
+.floating-ai-root{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(22px,env(safe-area-inset-bottom));z-index:1200;color:#173e52;font-family:inherit}
+.floating-ai-trigger{display:flex;align-items:center;gap:9px;border:1px solid #ffffff89;border-radius:100px;padding:11px 17px 11px 13px;background:linear-gradient(135deg,#173f5b,#237570);color:white;box-shadow:0 12px 35px #092b4370;cursor:pointer;font:inherit;font-size:12px;letter-spacing:.02em;transition:transform .2s ease,box-shadow .2s ease}
+.floating-ai-trigger:hover{transform:translateY(-3px);box-shadow:0 18px 38px #092b4380}
+.floating-ai-trigger>span{display:grid;place-items:center;border-radius:50%;width:32px;height:32px;background:#ffffff2e;font-size:22px;line-height:1}
+.floating-ai-trigger:focus-visible,.floating-ai-panel button:focus-visible,.floating-ai-panel a:focus-visible{outline:3px solid #80ccc5;outline-offset:3px}
+.floating-ai-panel{display:flex;flex-direction:column;width:min(405px,calc(100vw - 24px));height:min(630px,calc(100dvh - 105px));margin-bottom:13px;background:#fff;border:1px solid #d8e7e8;border-radius:22px;box-shadow:0 24px 70px #0d324f55;overflow:hidden}
+.floating-ai-panel[hidden]{display:none}
+.floating-ai-panel>header{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(110deg,#173e56,#236e6e);color:white;padding:15px 18px;flex-shrink:0}
+.floating-ai-panel>header div{display:grid;gap:3px}.floating-ai-panel>header span{font-size:10px;letter-spacing:.14em;color:#b8e3df}.floating-ai-panel>header strong{font-size:17px}
+.floating-ai-panel>header button{border:0;color:white;background:#ffffff26;font-size:24px;cursor:pointer;border-radius:50%;width:33px;height:33px;line-height:1}
+.floating-ai-panel .ai-chat{border:0;border-radius:0;padding:14px 17px;display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden}
+.floating-ai-panel .ai-chat-status{font-size:11px;flex-shrink:0}
+.floating-ai-panel .ai-disclosure{font-size:10px;line-height:1.45;margin:9px 0;padding:9px}
+.floating-ai-panel .ai-starters{padding:0 0 9px;max-height:125px;overflow-y:auto;flex-shrink:0}
+.floating-ai-panel .ai-starters>p{margin:4px 0}.floating-ai-panel .ai-starters button{padding:8px 10px;margin-top:5px;line-height:1.35;font-size:11px}
+.floating-ai-panel .ai-messages{overflow-y:auto;overflow-x:hidden;flex:1;min-height:70px;align-content:start;gap:10px;scrollbar-width:thin}
+.floating-ai-panel .ai-message{padding:12px;border-radius:12px}.floating-ai-panel .ai-message>p{font-size:12px;line-height:1.55}.floating-ai-panel .ai-message .ai-cards{grid-template-columns:1fr}
+.floating-ai-panel .ai-proposal{padding:12px}.floating-ai-panel .ai-proposal dl{grid-template-columns:1fr}
+.floating-ai-panel .ai-card img{height:110px}.floating-ai-panel .ai-card-body{padding:12px}
+.floating-ai-panel .ai-composer{margin-top:6px;padding-top:9px;flex-shrink:0}.floating-ai-panel .ai-composer label{font-size:11px;margin-bottom:5px}.floating-ai-panel .ai-composer textarea{min-height:45px;max-height:80px;padding:9px;font-size:12px}.floating-ai-panel .ai-composer>div{margin-top:5px}.floating-ai-panel .ai-composer small{font-size:9px}.floating-ai-panel .ai-composer button{font-size:11px;padding:9px}
+.floating-ai-panel>footer{padding:9px 17px;border-top:1px solid #e0ebeb;text-align:center;flex-shrink:0;font-size:11px}.floating-ai-panel>footer a{color:#1d6467;font-weight:700;text-decoration:none}
+.floating-ai-panel:has(.floating-ai-guest){height:auto;min-height:220px}.floating-ai-guest{padding:25px;line-height:1.6}.floating-ai-guest a{display:inline-flex;background:#17465d;color:white;border-radius:12px;text-decoration:none;padding:11px 15px;font-weight:700}
+@media(max-width:600px){.floating-ai-root{right:12px;bottom:max(12px,env(safe-area-inset-bottom))}.floating-ai-panel{height:min(690px,calc(100dvh - 88px));width:calc(100vw - 24px)}.floating-ai-trigger{padding:9px 12px}.floating-ai-trigger b{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.floating-ai-trigger{transition:none}}
+
+.floating-ai-panel .ai-conversation-toolbar{gap:6px;padding:8px 0;flex-shrink:0}.floating-ai-panel .ai-conversation-toolbar label{font-size:10px}.floating-ai-panel .ai-conversation-toolbar select{font-size:11px;min-height:32px;padding:6px}.floating-ai-panel .ai-conversation-toolbar button{font-size:10px;padding:6px}.ai-compact-memory{font-size:11px;color:#196766;margin:5px 0 10px;flex-shrink:0}

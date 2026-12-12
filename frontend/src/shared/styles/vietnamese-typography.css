@@ -1,0 +1,46 @@
+/* Font thường/nghiêng có đủ dấu tiếng Việt, dùng chung ở trang khách hàng và quản trị. */
+:root {
+  --font-ui: "Noto Sans", "Segoe UI", Arial, sans-serif;
+  --font-display: "Noto Serif", "Times New Roman", serif;
+  font-family: var(--font-ui);
+}
+body, button, input, select, textarea { font-family: var(--font-ui); }
+
+/* Chừa khoảng trên/dưới dấu kép; giảm độ ép chữ ở tiêu đề nghiêng. */
+.flight-hero h1, .hero-copy h1, .story-copy h2, .holiday-hero-content h1 {
+  line-height: 1.24;
+}
+.flight-hero h1 em, .hero-copy h1 em, .story-copy h2 em, .holiday-hero-content h1 em {
+  font-family: var(--font-display);
+  letter-spacing: -.018em;
+}
+.postcard-stamp small, .postcard-stamp i { line-height: 1.6; letter-spacing: .04em; }
+.topbar .nav-links { gap: clamp(14px, 2vw, 32px); }
+.topbar .nav-links a, .flight-nav a { white-space: nowrap; }
+
+@media (max-width: 600px) {
+  .flight-hero h1 { font-size: clamp(33px, 8.4vw, 46px); }
+  .flight-hero h1 em { letter-spacing: -.025em; }
+  .hero-copy h1 { font-size: clamp(39px, 10vw, 56px); }
+}
+
+/* Nhãn tiếng Việt dài hơn: tránh nút điều hướng bị gập thành nhiều dòng. */
+.nav-cta-short { display: none; }
+.topbar .nav-cta > span { font-size: inherit; }
+@media (max-width: 860px) {
+  .topbar { grid-template-columns: minmax(0, 1fr) auto; padding-inline: 14px; }
+  .topbar .nav-actions { gap: 6px !important; }
+  .topbar .brand { gap: 7px; font-size: 10px; letter-spacing: 1.5px; }
+  .topbar .brand-mark { width: 28px; height: 28px; }
+  .topbar .mobile-holidays-link { white-space: nowrap; }
+  .holidays-shell .mobile-holidays-link { display: none; }
+  .topbar .nav-cta { white-space: nowrap; font-size: 10px; padding: 10px; gap: 0; }
+  .topbar .nav-cta > svg, .topbar .nav-cta-full { display: none; }
+  .topbar .nav-cta-short { display: inline; }
+  .topbar .account-menu summary { gap: 5px; }
+  .topbar .account-menu summary > span:first-child { max-width: 50px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (max-width: 380px) {
+  /* Giữ logo và tên truy cập đầy đủ, dành chỗ cho thông báo/tài khoản trên máy nhỏ. */
+  .topbar .brand > span:last-child { display: none; }
+}

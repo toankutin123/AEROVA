@@ -1,0 +1,19 @@
+[
+  "backend/src/main/java/com/airline/service/ai/AdminAiAnswerService.java",
+  "backend/src/main/java/com/airline/service/ai/AdminAiContextService.java",
+  "backend/src/main/java/com/airline/service/ai/AdminAiService.java",
+  "backend/src/main/java/com/airline/service/ai/AdminBusinessTrendService.java",
+  "backend/src/main/java/com/airline/service/ai/AdminDriverReportService.java",
+  "backend/src/main/java/com/airline/service/ai/AdminReportQueryService.java",
+  "backend/src/test/java/com/airline/ai/AdminAiReportingTest.java",
+  "backend/src/test/java/com/airline/service/ai/AdminReportQueryServiceTest.java",
+  "docs/ADMIN-AI-REPORTING.md",
+  "docs/ADMIN-AI-VALIDATION.json",
+  "docs/AI-TRAVEL-MEMORY-ADMIN.md",
+  "frontend/src/shared/components/ai/AdminAiFacts.jsx",
+  "frontend/src/shared/components/ai/AdminAiTools.jsx",
+  "frontend/src/shared/components/ai/AdminAiTrends.jsx",
+  "frontend/src/shared/features/ai/AssistantWorkspace.jsx",
+  "frontend/src/user/styles/ai-workspace.css",
+  "docs/ADMIN-AI-UPDATE-FILES.json"
+]
