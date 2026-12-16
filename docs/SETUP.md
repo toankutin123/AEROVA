@@ -1,6 +1,24 @@
-# AEROVA — PostgreSQL 16 + Docker
+# Cài đặt và chạy dự án
 
-## Khởi chạy trên Windows
+[Danh mục tài liệu](README.md) · [Trang dự án](../README.md)
+
+Các hướng dẫn được gom theo chủ đề. Những phần mô tả bản cập nhật hoặc kết quả kiểm tra trong từng chương là ghi nhận lịch sử; cấu hình đang chạy cần đối chiếu với mã nguồn và môi trường của bạn.
+
+## Nội dung
+
+- [DOCKER-SETUP.md](#source-docker-setup-md)
+- [frontend/README.md](#source-frontend-readme-md)
+
+
+---
+
+<a id="source-docker-setup-md"></a>
+
+## DOCKER-SETUP.md
+
+### AEROVA — PostgreSQL 16 + Docker
+
+#### Khởi chạy trên Windows
 
 1. Mở Docker Desktop (Linux containers), chờ engine hoạt động.
 2. Giải nén dự án; mở PowerShell trong thư mục có `docker-compose.yml`.
@@ -27,7 +45,7 @@ Cấu hình mặc định: PostgreSQL 5433 (tránh trùng PostgreSQL cài trên 
 
 Đổi cổng hoặc thông tin DB trong `.env` trước lần đầu khởi tạo. Cổng PostgreSQL bên trong Docker luôn là 5432. Thay POSTGRES_PORT không ảnh hưởng kết nối backend → DB.
 
-## Quy trình tạo DB
+#### Quy trình tạo DB
 
 1. `postgres` tạo database/user, chạy schema **24 bảng**, nạp 31 combo và 4 nhóm dữ liệu tham khảo trang chủ, tạo 3 view.
 2. `db-seed` chạy Spring Boot với `docker,demo`: sử dụng chính `DemoData`, `CommerceDemoData`, `V2DemoData` để tạo tài khoản, vé, chuyến xe, thanh toán, đánh giá và nhật ký. Seed chạy trong transaction và dùng marker để không tạo trùng khi chạy lại.
@@ -36,7 +54,7 @@ Cấu hình mặc định: PostgreSQL 5433 (tránh trùng PostgreSQL cài trên 
 
 Khóa `document.key` được sinh ngẫu nhiên trong volume `backend_data`; cả `db-seed` và `backend` dùng cùng volume. Không thay khóa khi đã có giấy tờ/mã đón khách được mã hóa trong DB.
 
-## Chỉ cần database có đầy đủ dữ liệu
+#### Chỉ cần database có đầy đủ dữ liệu
 
 ```powershell
 docker compose up -d postgres adminer
@@ -59,9 +77,9 @@ Nếu terminal xử lý dấu nháy khác, với thông tin mặc định có th
 docker compose exec postgres psql -U aerova -d aerova -v ON_ERROR_STOP=1 -f /checks/verify.sql
 ```
 
-Xem thêm `database/queries.sql` và `database/SCHEMA.md`.
+Xem thêm `database/queries.sql` và [database/SCHEMA.md](DATABASE.md#source-database-schema-md).
 
-## Tài khoản demo
+#### Tài khoản demo
 
 | Vai trò | Email | Mật khẩu |
 |---|---|---|
@@ -73,7 +91,7 @@ Xem thêm `database/queries.sql` và `database/SCHEMA.md`.
 
 Có thêm tài khoản bị khóa, tài xế chờ duyệt/cần bổ sung/tạm khóa và `traveler1@aerova.demo` đến `traveler60@aerova.demo` (UserDemo123!). Tất cả thanh toán là demo, không trừ tiền thật. Thông tin này dành cho môi trường học tập cục bộ.
 
-## Số liệu dự kiến trên database mới
+#### Số liệu dự kiến trên database mới
 
 | Dữ liệu | Số lượng |
 |---|---:|
@@ -93,7 +111,7 @@ Các bảng hoàn tiền, thay đổi lịch bay, phản hồi ảnh hưởng v�
 
 `site_content` lưu nguyên các mảng tĩnh của HomePage/BookingPanel để truy vấn và phát triển sau; frontend vẫn dùng các mảng đó. Các màn nghiệp vụ Holidays/đặt vé/tài xế/doanh thu đã lấy DB qua API. Không biến giá minh họa ở trang chủ thành tồn vé thật.
 
-## Chạy backend/frontend bằng IDE với DB Docker
+#### Chạy backend/frontend bằng IDE với DB Docker
 
 Chạy hai lệnh trong phần “Chỉ cần database” trước. Sau đó dừng backend/frontend Docker nếu đang chạy để tránh trùng cổng:
 
@@ -127,7 +145,7 @@ npm run dev
 
 File `.env` chỉ được Docker Compose nạp tự động; Java chạy qua Maven không tự đọc `.env`. Nếu đổi BACKEND_PORT và chạy frontend Vite local, chỉnh proxy trong `frontend/vite.config.js` theo cổng đã chọn.
 
-## Lưu dữ liệu, sao lưu, khôi phục
+#### Lưu dữ liệu, sao lưu, khôi phục
 
 `docker compose stop` hoặc `docker compose down` giữ lại dữ liệu. Lần sau chạy `docker compose up -d`.
 
@@ -151,7 +169,7 @@ Khôi phục vào **một dự án/thư mục Docker mới**:
 5. Tạo container chưa chạy: `docker compose create --build db-seed`; rồi `docker compose cp ./backups/document.key db-seed:/app/data/document.key` để phục hồi đúng khóa vào volume chung.
 6. `docker compose up -d --build --pull always`. Marker đã được restore nên seed không tạo lại dữ liệu mẫu.
 
-## DB/volume đã tồn tại
+#### DB/volume đã tồn tại
 
 PostgreSQL chỉ chạy `/docker-entrypoint-initdb.d` khi volume dữ liệu trống. Backend/db-seed cũng chạy schema và static SQL có `IF NOT EXISTS`/`ON CONFLICT DO NOTHING`, nên có thể bổ sung bảng/seed khi volume đã tồn tại; dữ liệu hiện có không bị xóa. Cơ chế này không thay thế công cụ migration cho thay đổi kiểu cột về sau.
 
@@ -159,7 +177,7 @@ Nếu DB PostgreSQL cũ đã có hồ sơ được mã hóa nhưng container bac
 
 Không chạy `docker compose down -v` để sửa lỗi thông thường: lệnh đó xóa cả DB lẫn khóa. Nếu muốn bộ demo mới theo ngày hiện tại, dùng một tên Compose project khác, ví dụ `docker compose -p aerova_demo_moi up -d --build` sau khi dừng stack cũ để nhường cổng.
 
-## Khắc phục lỗi
+#### Khắc phục lỗi
 
 - Cổng 5433/8080/5173/8081 đang dùng: đổi cổng tương ứng trong `.env`, chạy lại Compose.
 - `db-seed` Exited khác 0: `docker compose logs db-seed`; sửa lỗi rồi `docker compose up -d --build --pull always`. Không xóa volume.
@@ -168,3 +186,21 @@ Không chạy `docker compose down -v` để sửa lỗi thông thường: lện
 - Không tìm thấy chuyến bay khi dùng lại demo sau hơn 30 ngày: mở quản trị tạo chuyến mới; seed không tự thay lịch đã lưu.
 
 Nguồn chính thức về init/persistence: https://docs.docker.com/guides/postgresql/immediate-setup-and-data-persistence/
+
+---
+
+<a id="source-frontend-readme-md"></a>
+
+## frontend/README.md
+
+### AEROVA frontend
+
+React + Vite + Three.js + React Router + Framer Motion.
+
+Chạy `npm ci` và `npm run dev`, mở http://localhost:5173. Chạy backend ở cổng 8080 để sử dụng tài khoản. `npm run build` tạo bản production; `npm run preview` cũng chuyển tiếp `/api` tới backend khi thử tại máy.
+
+Các trang mới nằm trong `src/pages`, trạng thái tài khoản trong `src/context/AuthContext.jsx`, API trong `src/services/auth.js`, kiểu dáng mới trong `src/auth.css`.
+
+`AirplaneScene.jsx` luôn được giữ trên App khi đổi route. Props `sceneMode` và `weatherMode` đi qua ref, camera đổi góc nhẹ bằng nội suy; mô hình GLB không tải lại sau mỗi chuyển trang. Chuyển cảnh form nằm trong `App.jsx`.
+
+Xem [../README.md](HISTORY.md#source-readme-md) để biết toàn bộ hướng dẫn, luồng đặt lại mật khẩu và giới hạn hiện tại. Khi deploy riêng frontend, máy chủ phải fallback các route về `index.html` và proxy `/api` tới Spring Boot.

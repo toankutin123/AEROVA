@@ -1,1 +1,0 @@
-Các ảnh trong thư mục này là dữ liệu giả để thử chức năng upload. Có thể chọn sample-document.png cho bốn trường giấy tờ, sample-avatar.png cho ảnh đại diện và sample-vehicle.png cho ảnh xe. Không dùng chúng làm giấy tờ xác minh thật.

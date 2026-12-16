@@ -27,4 +27,4 @@ for seed_container in $seed_containers; do
   fi
 done
 docker compose logs --tail 12 db-seed
-printf '%s\n' 'Đã hoàn tất. Mặc định: http://localhost:5173; nếu đổi port hãy dùng port trong .env.' 'Kịch bản kiểm tra: docs/LARGE-DEMO-TEST-CASES.md'
+printf '%s\n' 'Đã hoàn tất. Mặc định: http://localhost:5173; nếu đổi port hãy dùng port trong .env.' 'Kịch bản kiểm tra: docs/DEMO.md#source-docs-large-demo-test-cases-md'

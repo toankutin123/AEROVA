@@ -1,8 +1,25 @@
-# Cấu trúc cơ sở dữ liệu AEROVA
+# Cấu trúc cơ sở dữ liệu
+
+[Danh mục tài liệu](README.md) · [Trang dự án](../README.md)
+
+Các hướng dẫn được gom theo chủ đề. Những phần mô tả bản cập nhật hoặc kết quả kiểm tra trong từng chương là ghi nhận lịch sử; cấu hình đang chạy cần đối chiếu với mã nguồn và môi trường của bạn.
+
+## Nội dung
+
+- [database/SCHEMA.md](#source-database-schema-md)
+
+
+---
+
+<a id="source-database-schema-md"></a>
+
+## database/SCHEMA.md
+
+### Cấu trúc cơ sở dữ liệu AEROVA
 
 Cơ sở dữ liệu PostgreSQL 16 được xây dựng theo truy vấn JDBC và dữ liệu tĩnh thực tế trong dự án. Giữ tên bảng/cột để các API hiện có dùng được ngay. Đơn vị tiền: số nguyên VNĐ (`BIGINT`); thời điểm dùng `TIMESTAMPTZ`; các truy vấn doanh thu nhóm ngày/tháng theo `Asia/Ho_Chi_Minh`.
 
-## 24 bảng
+#### 24 bảng
 
 | Bảng | Nội dung / quan hệ chính |
 |---|---|
@@ -33,7 +50,7 @@ Cơ sở dữ liệu PostgreSQL 16 được xây dựng theo truy vấn JDBC và
 
 Schema chính xác (PK/FK/UNIQUE/CHECK/index và kiểu cột) ở `backend/src/main/resources/schema-postgres.sql`.
 
-## Quan hệ đặt vé
+#### Quan hệ đặt vé
 
 ```mermaid
 erDiagram
@@ -50,7 +67,7 @@ erDiagram
 
 `booking_orders` là đơn nhiều chặng; `flight_bookings` là từng chặng. Bản cũ giữ order_id NULL. Ghế `blocked` thể hiện tồn ghế đã bán của vé cũ không có danh sách hành khách. Khi mở sơ đồ lần đầu, `SeatInventory` tạo 120 ghế và giữ đúng tồn kho đang có.
 
-## Quan hệ tài xế
+#### Quan hệ tài xế
 
 ```mermaid
 erDiagram
@@ -63,7 +80,7 @@ erDiagram
 
 Tài xế vẫn có role USER; quyền nhận chuyến phụ thuộc hồ sơ đã duyệt và trạng thái sẵn sàng. Không thêm role DRIVER làm sai luồng phân quyền có sẵn.
 
-## Nguồn dữ liệu và cách nạp
+#### Nguồn dữ liệu và cách nạp
 
 | Nguồn | Đích | Cơ chế |
 |---|---|---|
@@ -87,7 +104,7 @@ node scripts/generate_static_sql.mjs
 
 Chạy lại SQL chỉ thêm mục chưa có, không ghi đè nội dung admin đã sửa. Nếu chỉnh nguồn và muốn cập nhật dữ liệu đã tồn tại, cần UPDATE có chủ đích hoặc sửa bằng giao diện admin.
 
-## View kiểm tra
+#### View kiểm tra
 
 - `v_holiday_catalog`: giải JSON thành các cột city/title/airport/nights/room_rate/discount.
 - `v_driver_monthly_revenue`: doanh thu thực nhận demo theo tháng thanh toán, số chuyến đã trả tiền.

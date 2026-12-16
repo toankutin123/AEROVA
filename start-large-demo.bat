@@ -31,7 +31,7 @@ if not defined SEED_OK goto failed
 docker compose logs --tail 12 db-seed
 echo.
 echo Da nap xong hoac bo qua vi bo mau da ton tai. Database cu duoc giu nguyen.
-echo Mac dinh: http://localhost:5173 - Xem docs\LARGE-DEMO-TEST-CASES.md de thu.
+echo Mac dinh: http://localhost:5173 - Xem docs\DEMO.md de thu.
 echo Tai khoan khach: bulk001@aerova.demo / UserDemo123!
 echo Tai xe Ha Noi: driver.han.high@aerova.demo / DriverDemo123!
 echo Neu ban doi port trong .env, hay dung port da cau hinh.
