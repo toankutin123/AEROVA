@@ -27,7 +27,7 @@ Các hướng dẫn được gom theo chủ đề. Những phần mô tả bản
 
 1. Giải nén toàn bộ ZIP mới vào một thư mục riêng. Cần Node.js 22.12+ (hoặc 24), JDK 21 và Maven 3.9+ trong PATH.
 2. Dừng backend/frontend cũ nếu đang chiếm cổng 8080/5173.
-3. Chạy `start-demo.bat` ở thư mục `airline-project`. Chờ backend báo `Started AirlineApplication` và Vite hiển thị địa chỉ.
+3. Chạy chế độ demo theo hướng dẫn SETUP ở thư mục `airline-project`. Chờ backend báo `Started AirlineApplication` và Vite hiển thị địa chỉ.
 4. Mở http://localhost:5173/login.
 
 Chạy thủ công bằng hai terminal:
@@ -43,7 +43,7 @@ npm ci
 npm run dev
 ```
 
-`start-demo.bat` chỉ tự cài npm khi chưa có node_modules; sau khi thay package-lock.json, chạy `npm ci` lại. Frontend cần backend để lấy danh sách Holidays. Nếu backend chưa chạy, trang báo lỗi và có nút thử lại; không tự đưa combo đã ẩn trở lại bằng dữ liệu frontend cũ.
+Sau khi thay package-lock.json, chạy `npm ci` trong thư mục frontend. Frontend cần backend để lấy danh sách Holidays. Nếu backend chưa chạy, trang báo lỗi và có nút thử lại.
 
 #### Tài khoản mẫu
 
@@ -58,7 +58,7 @@ npm run dev
 
 Demo dùng DB riêng `backend/data/aerova-demo.mv.db`; chế độ thông thường dùng `backend/data/aerova.mv.db`. Không ghi đè tài khoản hiện có trong DB thông thường. Lần đầu demo tạo 9 tài khoản (gồm 5 tài xế; xem [DEMO-TRANSFERS.md](DEMO.md#source-docs-demo-transfers-md)), 3 combo đang hiển thị, 1 combo nháp `danang-draft` và 2 kế hoạch: Đà Nẵng của Toàn, Phú Quốc của Minh Anh.
 
-Các thay đổi vẫn còn khi khởi động lại. Seeder chỉ chạy một lần, không đặt lại mật khẩu, quyền hoặc giá đã sửa. Muốn thử lại từ đầu: dừng backend demo, đổi tên `aerova-demo.mv.db` thành một bản sao dự phòng, rồi chạy `start-demo.bat`. Không đổi tên/xóa DB khi backend đang mở. Ngày kế hoạch mẫu được tạo theo ngày chạy lần đầu; nếu giữ DB quá lâu, hãy mở combo và chọn ngày mới.
+Các thay đổi vẫn còn khi khởi động lại. Seeder chỉ chạy một lần, không đặt lại mật khẩu, quyền hoặc giá đã sửa. Muốn thử lại từ đầu: dừng backend demo, đổi tên `aerova-demo.mv.db` thành một bản sao dự phòng, rồi chạy chế độ demo theo hướng dẫn SETUP. Không đổi tên/xóa DB khi backend đang mở. Ngày kế hoạch mẫu được tạo theo ngày chạy lần đầu; nếu giữ DB quá lâu, hãy mở combo và chọn ngày mới.
 
 #### Kịch bản kiểm tra thủ công
 
@@ -126,7 +126,7 @@ Backend test chạy H2 in-memory riêng, không sửa DB demo hoặc DB cá nhâ
 
 #### Chạy bản mẫu
 
-Giải nén toàn bộ ZIP vào thư mục riêng, chạy `start-demo.bat`, rồi mở http://localhost:5173/login. Cần Node.js 22.12+ hoặc 24, JDK 21 và Maven 3.9+. Hai terminal backend/frontend phải chạy xong; dùng cùng hostname `localhost`.
+Giải nén toàn bộ ZIP vào thư mục riêng, chạy chế độ demo theo hướng dẫn SETUP, rồi mở http://localhost:5173/login. Cần Node.js 22.12+ hoặc 24, JDK 21 và Maven 3.9+. Hai terminal backend/frontend phải chạy xong; dùng cùng hostname `localhost`.
 
 Trên macOS/Linux, chạy hai terminal:
 
@@ -256,7 +256,7 @@ Một file dữ liệu quan hệ: `backend/src/main/resources/demo/aerova-vietna
 
 #### Cài bản cập nhật
 
-**Cách nhanh trên Windows:** chạy `start-large-demo.bat` sau khi chép bản cập nhật. Script tự bật cờ cho lần chạy này, chờ seed xong, không sửa `.env`. Linux/macOS dùng `bash start-large-demo.sh`. Tài khoản và bảng kết quả mong đợi: [docs/LARGE-DEMO-TEST-CASES.md](DEMO.md#source-docs-large-demo-test-cases-md).
+Trên Windows, nạp dữ liệu lớn bằng các lệnh PowerShell trong [hướng dẫn cài đặt](SETUP.md#chay-truc-tiep-trong-terminal). Linux/macOS dùng `bash start-large-demo.sh`. Tài khoản và kết quả mong đợi nằm trong chương kịch bản dữ liệu lớn bên dưới.
 
 Cách nạp thủ công vẫn dùng các bước sau:
 
@@ -389,7 +389,7 @@ python scripts/generate_large_demo.py --anchor 2026-11-01
 
 #### Nạp bằng một lần chạy
 
-Windows: mở Docker Desktop, chép bản cập nhật vào project, chạy **start-large-demo.bat** ở thư mục gốc. Linux/macOS: chạy `bash start-large-demo.sh`.
+Windows dùng các lệnh PowerShell trong [hướng dẫn cài đặt](SETUP.md#chay-truc-tiep-trong-terminal). Linux/macOS chạy `bash start-large-demo.sh` từ thư mục gốc.
 
 Script dùng lệnh build đang có `docker compose up -d --build --pull always`, chờ `db-seed` kết thúc và kiểm tra exit code thực của container. Cờ `LARGE_DEMO_DATA=true` chỉ bật trong tiến trình script; không ghi đè `.env`, API key, port hoặc volume. Nếu chưa có `.env`, script sao chép `.env.example`. Chạy lại không nhân đôi dữ liệu vì marker seed đã có. Giữ Docker Compose có hỗ trợ `docker compose wait` (Docker Desktop hiện tại).
 
@@ -451,7 +451,7 @@ Nếu có giao dịch từ tài khoản khác cùng lúc, tổng ngày còn bao 
 
 ### 15 combo bổ sung — dữ liệu thử Holidays
 
-Chạy `start-demo.bat`. Backend tự thêm 15 combo vào DB demo hiện có ở lần khởi động đầu sau cập nhật; không cần reset DB. Không sửa combo cũ, mật khẩu, vé hoặc lịch bay. Lần chạy sau không ghi đè giá/ẩn hiện admin đã chỉnh.
+Chạy chế độ demo theo hướng dẫn SETUP. Backend tự thêm 15 combo vào DB demo hiện có ở lần khởi động đầu sau cập nhật; không cần reset DB. Không sửa combo cũ, mật khẩu, vé hoặc lịch bay. Lần chạy sau không ghi đè giá/ẩn hiện admin đã chỉnh.
 
 Tổng mặc định: **18 combo công khai + 1 bản nháp cũ**. Bộ bổ sung chỉ tự tạo ở profile `demo`.
 
@@ -510,7 +510,7 @@ Trong bản người dùng cung cấp, thanh toán demo đã có cho **vé máy 
 
 ### 12 combo tại 6 điểm đến mới
 
-Mỗi nơi có 2 gói: Hà Nội, TP. Hồ Chí Minh, Huế, Nha Trang, Quy Nhơn, Cần Thơ. Tổng 30 combo công khai, 1 bản nháp. Chạy start-demo.bat để tự bổ sung vào DB demo hiện có; không reset DB, không ghi đè combo admin đã sửa.
+Mỗi nơi có 2 gói: Hà Nội, TP. Hồ Chí Minh, Huế, Nha Trang, Quy Nhơn, Cần Thơ. Tổng 30 combo công khai, 1 bản nháp. Chạy chế độ demo theo hướng dẫn SETUP để tự bổ sung vào DB demo hiện có; không reset DB, không ghi đè combo admin đã sửa.
 
 Để thấy combo Hà Nội, chọn nơi khởi hành TP. Hồ Chí Minh; để thấy combo TP. Hồ Chí Minh, chọn Hà Nội. Gói trùng sân bay đi/đến bị loại khỏi danh sách và backend từ chối lưu. Mở thẳng chi tiết sẽ chọn nơi khởi hành phù hợp.
 

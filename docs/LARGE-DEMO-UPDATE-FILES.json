@@ -39,6 +39,5 @@
   "frontend/src/user/styles/holidays.css",
   "frontend/tests/large-demo.test.mjs",
   "scripts/generate_large_demo.py",
-  "start-large-demo.bat",
   "start-large-demo.sh"
 ]

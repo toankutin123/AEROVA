@@ -71,7 +71,7 @@ Schema H2 và PostgreSQL được cập nhật bằng `CREATE TABLE IF NOT EXIST
 
 #### Chạy và đăng nhập
 
-Windows: chạy `start-demo.bat`. Hoặc mở hai terminal:
+Windows: chạy chế độ demo theo hướng dẫn SETUP. Hoặc mở hai terminal:
 
 ```sh
 cd backend
@@ -181,7 +181,7 @@ Trước khi dùng thật cần nối lịch bay/giá/tồn ghế từ nhà cung
 
 #### Sử dụng
 
-1. Khởi động backend/frontend theo cách đang dùng. Cấu hình PostgreSQL, Docker và script start-postgres.bat được giữ nguyên.
+1. Khởi động backend/frontend theo cách đang dùng. Cấu hình PostgreSQL và Docker được giữ nguyên.
 2. Admin → Vé máy bay → **Tạo 1 vé demo ngẫu nhiên**. Hệ thống chọn một chuyến đang mở bán, còn ghế và khởi hành sau hơn 2 giờ; tạo 1 hành khách giả, giữ ghế và thanh toán mô phỏng qua luồng nghiệp vụ hiện có.
 3. Nếu không có chuyến phù hợp, vào **Quản lý chuyến bay → Tạo chuyến**, nhập lịch tương lai và giá, rồi thử lại. Nút demo không tự tạo chuyến hoặc chỉnh lịch đang có.
 4. Mở chi tiết: **PNR** là mã đặt chỗ toàn hành trình; **Mã vé AVT-…** là mã vé điện tử riêng cho từng hành khách và từng chặng.
@@ -229,7 +229,7 @@ Bản tiếp theo của Flight Booking V2, ngày 22/09/2026. Giữ nguyên các 
 
 #### Chạy bản cập nhật
 
-Giải nén và chạy `start-demo.bat` trên Windows, hoặc chạy hai terminal như hướng dẫn [BOOKING-V2.md](BOOKING.md#source-docs-booking-v2-md). Cần Node.js 22.12+/24, Maven 3.9+, JDK 21; môi trường Java 17 dùng thêm `-Djava.version=17` cho Maven.
+Giải nén và chạy chế độ demo theo hướng dẫn SETUP trên Windows, hoặc chạy hai terminal như hướng dẫn [BOOKING-V2.md](BOOKING.md#source-docs-booking-v2-md). Cần Node.js 22.12+/24, Maven 3.9+, JDK 21; môi trường Java 17 dùng thêm `-Djava.version=17` cho Maven.
 
 Khi nâng cấp dự án cũ: dừng backend/frontend, sao lưu thư mục `backend/data` cùng khóa mã hóa; chép mã nguồn mới, giữ DB và khóa cũ, chạy `npm ci` trong `frontend`, rồi khởi động lại. Không chạy đồng thời hai backend trên cùng DB file. `schema.sql` bổ sung cột/bảng nếu chưa có; không xóa đơn cũ. Đây vẫn là cơ chế schema cho demo, chưa thay thế migration production có phiên bản.
 
@@ -335,7 +335,7 @@ Mở combo → **Đặt combo & thanh toán demo** → nhập liên hệ và đ�
 - Các đơn thuộc tài khoản, backend chặn đọc/thanh toán/hủy đơn của người khác. Gửi trùng hoặc đồng thời không thu hai lần.
 - Combo là nghiệp vụ đặt đơn/thanh toán mô phỏng riêng: chưa giữ ghế chuyến bay thực tế, phòng khách sạn hoặc tự tạo cuốc xe. Không tự phát hành mã vé AVT từ đơn combo.
 
-Chạy start-demo.bat hoặc cấu hình demo payments trên môi trường Docker đang sử dụng. Tài khoản mẫu user@aerova.demo / UserDemo123!, admin@aerova.demo / AdminDemo123! nếu đã bật seed demo. Không reset DB để thêm chức năng.
+Chạy chế độ demo theo hướng dẫn SETUP hoặc cấu hình demo payments trên môi trường Docker đang sử dụng. Tài khoản mẫu user@aerova.demo / UserDemo123!, admin@aerova.demo / AdminDemo123! nếu đã bật seed demo. Không reset DB để thêm chức năng.
 
 ---
 
@@ -364,7 +364,7 @@ npm ci
 npm run dev
 ```
 
-Mở http://localhost:5173. Backend dùng cổng 8080. Không cần Docker hoặc MySQL: ứng dụng dùng H2, lưu dữ liệu tại `backend/data/aerova-demo.mv.db` khi chạy từ thư mục backend. Hai file `.bat` ở thư mục gốc hỗ trợ mở từng phần.
+Mở http://localhost:5173. Backend dùng cổng 8080. Không cần Docker hoặc MySQL: ứng dụng dùng H2, lưu dữ liệu tại `backend/data/aerova-demo.mv.db` khi chạy từ thư mục backend. Chạy từng phần trong hai terminal theo các lệnh phía trên.
 
 Không xóa thư mục `backend/data` khi cập nhật từ bản trước. Schema bổ sung bảng và cột; dữ liệu cũ được giữ lại. Cần giữ nguyên khóa `data/document.key` để đọc hồ sơ tài xế cũ.
 

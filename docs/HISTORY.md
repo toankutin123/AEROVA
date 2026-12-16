@@ -52,12 +52,12 @@ Xem [hướng dẫn mã vé và demo ngẫu nhiên](BOOKING.md#source-docs-ticke
 
 ### Chạy AEROVA với PostgreSQL Docker
 
-Bản cập nhật DB: **[DOCKER-SETUP.md](SETUP.md#source-docker-setup-md)**. Mở Docker Desktop rồi chạy `start-postgres.bat`, hoặc `docker compose up -d --build --pull always`.
+Bản cập nhật DB: **[DOCKER-SETUP.md](SETUP.md#source-docker-setup-md)**. Mở Docker Desktop rồi chạy `docker compose up -d --build`, hoặc `docker compose up -d --build --pull always`.
 
 - Website: http://localhost:5173 — Adminer: http://localhost:8081.
 - 24 bảng, dữ liệu mẫu theo chương trình, seed tự động không tạo trùng.
 - [Cấu trúc dự án](ARCHITECTURE.md#source-database-project-structure-md) · [Schema và nguồn dữ liệu](DATABASE.md#source-database-schema-md) · [Kết quả kiểm tra](TESTING.md#source-database-validation-md).
-- Các script `start-demo.bat`/`start-dev.bat` bên dưới vẫn là lựa chọn H2 cũ. Dùng `start-postgres.bat` để chạy PostgreSQL.
+Chế độ local dùng profile `demo` hoặc `dev` với H2. Chế độ Docker dùng PostgreSQL. Xem [lệnh chạy trực tiếp](SETUP.md#chay-truc-tiep-trong-terminal).
 
 ---
 
@@ -67,7 +67,7 @@ Hà Nội, TP. Hồ Chí Minh, Huế, Nha Trang, Quy Nhơn, Cần Thơ; tổng 3
 
 ### Bổ sung 15 combo để kiểm tra Holidays
 
-Chạy `start-demo.bat` để tự thêm dữ liệu vào DB demo đang dùng. Xem [bảng combo và kịch bản kiểm tra](DEMO.md#source-docs-demo-combos-15-md). Có tìm kiếm không dấu, lọc theo nhóm điểm đến và sắp xếp giá tăng/giảm. Thanh toán demo vé/xe giữ theo bản gốc; combo hiện tính giá và lưu kế hoạch.
+Chạy chế độ demo theo hướng dẫn SETUP để tự thêm dữ liệu vào DB demo đang dùng. Xem [bảng combo và kịch bản kiểm tra](DEMO.md#source-docs-demo-combos-15-md). Có tìm kiếm không dấu, lọc theo nhóm điểm đến và sắp xếp giá tăng/giảm. Thanh toán demo vé/xe giữ theo bản gốc; combo hiện tính giá và lưu kế hoạch.
 
 > **Flight Operations — 22/09/2026:** thêm quản lý chuyến bay, giá riêng từng hạng, xem trước ảnh hưởng khi đổi lịch/hủy chuyến, lựa chọn xử lý cho khách và đổi chuyến/hoàn tiền demo. Bắt đầu tại **[hướng dẫn điều hành chuyến bay](BOOKING.md#source-docs-flight-operations-md)**.
 >
@@ -81,7 +81,7 @@ Bản cập nhật đăng ký tài xế và đặt xe sân bay: duyệt hồ sơ
 
 #### Mới: Tài xế & đưa đón sân bay
 
-Chạy **`start-demo.bat`** để có **9 tài khoản, 5 hồ sơ tài xế và 9 chuyến mẫu**. Hướng dẫn đăng nhập, bảng tài xế/xe và các bước thử nằm tại **[docs/DEMO-TRANSFERS.md](DEMO.md#source-docs-demo-transfers-md)**.
+Chạy **chế độ demo theo hướng dẫn SETUP** để có **9 tài khoản, 5 hồ sơ tài xế và 9 chuyến mẫu**. Hướng dẫn đăng nhập, bảng tài xế/xe và các bước thử nằm tại **[docs/DEMO-TRANSFERS.md](DEMO.md#source-docs-demo-transfers-md)**.
 
 - Menu tên tài khoản có **Đặt xe sân bay**, **Chuyến xe của tôi**, **Đăng ký làm tài xế**, **Khu vực tài xế** và chuông thông báo.
 - `/driver/register`: thông tin cá nhân, CCCD, bằng lái, xe, số khách, khu vực, ảnh giấy tờ; chờ admin xác nhận số điện thoại.
@@ -101,7 +101,7 @@ Chạy **`start-demo.bat`** để có **9 tài khoản, 5 hồ sơ tài xế và
 
 #### Mới: Admin / User và dữ liệu mẫu
 
-**Để kiểm tra bản này trên Windows, chạy `start-demo.bat`**, sau đó mở http://localhost:5173/login. Script dùng profile `demo`, tạo DB mẫu riêng, không ghi đè dữ liệu tài khoản cũ.
+**Để kiểm tra bản này trên Windows, chạy chế độ demo theo hướng dẫn SETUP**, sau đó mở http://localhost:5173/login. Backend dùng profile `demo`, tạo DB mẫu riêng, không ghi đè dữ liệu tài khoản cũ.
 
 | Vai trò | Email mẫu | Mật khẩu ban đầu |
 |---|---|---|
@@ -142,7 +142,7 @@ npm run dev
 
 Mở **http://localhost:5173**. Backend chạy ở cổng **8080**; Vite chuyển tiếp `/api` đến backend. Dùng cùng một hostname trong toàn bộ luồng: `localhost`.
 
-Trên Windows có thể chạy `start-dev.bat` sau khi cài các công cụ trên. Script mở hai terminal; chờ cả hai khởi động xong rồi mở trình duyệt.
+Trên Windows, mở hai terminal và chạy backend/frontend theo [hướng dẫn cài đặt](SETUP.md#chay-truc-tiep-trong-terminal). Chờ cả hai khởi động xong rồi mở trình duyệt.
 
 #### Các trang đã liên kết
 

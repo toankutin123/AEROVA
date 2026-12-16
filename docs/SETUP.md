@@ -30,7 +30,7 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 docker compose up -d --build --pull always
 ```
 
-Hoặc nhấp đúp `start-postgres.bat`. Khi chạy toàn bộ bằng Docker, máy không cần cài Java, Maven, Node.js hay PostgreSQL riêng. Lần đầu cần Internet để tải image và dependencies.
+Khi chạy toàn bộ bằng Docker, máy không cần cài Java, Maven, Node.js hay PostgreSQL riêng. Lần đầu cần Internet để tải image và dependencies.
 
 | Thành phần | Địa chỉ mặc định |
 |---|---|
@@ -204,3 +204,49 @@ Các trang mới nằm trong `src/pages`, trạng thái tài khoản trong `src/
 `AirplaneScene.jsx` luôn được giữ trên App khi đổi route. Props `sceneMode` và `weatherMode` đi qua ref, camera đổi góc nhẹ bằng nội suy; mô hình GLB không tải lại sau mỗi chuyển trang. Chuyển cảnh form nằm trong `App.jsx`.
 
 Xem [../README.md](HISTORY.md#source-readme-md) để biết toàn bộ hướng dẫn, luồng đặt lại mật khẩu và giới hạn hiện tại. Khi deploy riêng frontend, máy chủ phải fallback các route về `index.html` và proxy `/api` tới Spring Boot.
+
+
+## Chạy trực tiếp trong terminal
+
+Các launcher Windows đã được loại bỏ. Dùng lệnh bên dưới từ thư mục gốc. Nếu đã có `.env`, giữ cấu hình hiện tại.
+
+### Backend và frontend cục bộ
+
+Mở hai terminal riêng. Backend demo dùng profile `demo`; thay bằng `dev` để chạy chế độ phát triển thông thường.
+
+```powershell
+cd backend
+mvn spring-boot:run "-Dspring-boot.run.profiles=demo"
+```
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+### PostgreSQL và toàn bộ ứng dụng bằng Docker
+
+Khởi động Docker Desktop. Chỉ sao chép file mẫu nếu chưa có `.env`.
+
+```powershell
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+docker compose up -d --build
+docker compose ps -a
+```
+
+### Bộ dữ liệu lớn trên Windows
+
+Tạo dataset trước khi build image để backend có đủ tài nguyên demo. Cần Python 3 và Docker Desktop.
+
+```powershell
+python scripts/generate_large_demo.py
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+$env:LARGE_DEMO_DATA = "true"
+docker compose up -d --build
+docker compose wait db-seed
+docker compose logs --tail 30 db-seed
+Remove-Item Env:LARGE_DEMO_DATA
+```
+
+Chỉ tiếp tục kiểm tra demo khi container `db-seed` kết thúc với mã 0. Nếu gặp lỗi, xem `docker compose logs --tail 60 db-seed backend postgres`. Biến môi trường trên chỉ dùng trong terminal hiện tại, không sửa `.env` hoặc xóa volume. Linux/macOS vẫn có thể dùng `bash start-large-demo.sh` sau khi tạo dataset.
